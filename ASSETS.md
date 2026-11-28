@@ -71,3 +71,5 @@ Original JPEGs, copied without AI changes. All 17 supplied images archived in ..
 - 15: buttercream-cupcakes.jpg — attachment baacfeb8-e9ca-49fb-9068-a2b381272e28
 - 16: dome-collection.jpg — attachment 1c0956f7-ca31-481b-9498-de9610f21b29
 - 17: flower-basket-cake.jpg — attachment f086bf1d-1547-4e3d-b751-e0baeb776058
+
+Homepage peach-peony-hero.jpg: AI-assisted lighting correction and warm ivory background cleanup of the client-supplied peach-peony-bouquet photo, requested 28 November. Original retained unchanged.
