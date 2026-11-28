@@ -94,8 +94,8 @@
 .site-header .simple-wordmark{line-height:1.2}
 .footer .simple-wordmark{width:auto;display:inline-block}
 .footer .simple-wordmark span{font-size:32px}
-.hero-portraits{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:stretch;background:var(--ivory)}
-.hero-portraits>figure{aspect-ratio:3/4;max-height:650px;background:var(--ivory)}
+.hero-portraits{max-width:1474px;margin-inline:auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:stretch;background:var(--ivory)}
+.hero-portraits>figure{width:100%;height:auto;min-width:0;aspect-ratio:3/4;background:var(--ivory)}
 .hero-portraits img{object-fit:contain;object-position:center;transform:none}
 .home-intro h1{font-size:clamp(38px,4.1vw,62px);max-width:1030px;line-height:1.12}
 .home-intro>p{font-size:16px;max-width:780px;line-height:1.85;text-wrap:pretty}
