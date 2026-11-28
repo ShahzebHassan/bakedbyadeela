@@ -1,0 +1,117 @@
+{
+  "buttercream-detail": {
+    "width": 1086,
+    "height": 1448,
+    "file": "buttercream-detail-studio"
+  },
+  "blush-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "blush-bouquet-studio"
+  },
+  "dome-collection": {
+    "width": 1268,
+    "height": 1240,
+    "file": "dome-collection-studio"
+  },
+  "citrus-rose-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "citrus-rose-bouquet-studio"
+  },
+  "sunset-petite-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "sunset-petite-bouquet-studio"
+  },
+  "jewel-bouquet": {
+    "width": 1122,
+    "height": 1402,
+    "file": "jewel-bouquet-studio"
+  },
+  "trailing-rose-wedding": {
+    "width": 1086,
+    "height": 1448,
+    "file": "trailing-rose-wedding-studio"
+  },
+  "bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "bouquet-studio"
+  },
+  "coral-garden-bouquet": {
+    "width": 1091,
+    "height": 1441,
+    "file": "coral-garden-bouquet-studio"
+  },
+  "flower-basket-cake": {
+    "width": 1086,
+    "height": 1448,
+    "file": "flower-basket-hero"
+  },
+  "buttercream-cupcakes": {
+    "width": 1086,
+    "height": 1448,
+    "file": "buttercream-cupcakes-studio"
+  },
+  "jewel-bouquet-detail": {
+    "width": 1086,
+    "height": 1448,
+    "file": "jewel-bouquet-detail-studio"
+  },
+  "bright-lily-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "bright-lily-bouquet-studio"
+  },
+  "blush-duo": {
+    "width": 1086,
+    "height": 1448,
+    "file": "blush-duo-studio"
+  },
+  "lilac-bouquet-detail": {
+    "width": 1086,
+    "height": 1448,
+    "file": "lilac-bouquet-detail-studio"
+  },
+  "pink-rose-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "pink-rose-bouquet-studio"
+  },
+  "pastel-rose-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "pastel-rose-bouquet-studio"
+  },
+  "wedding": {
+    "width": 1086,
+    "height": 1448,
+    "file": "wedding-studio"
+  },
+  "cake": {
+    "width": 1086,
+    "height": 1448,
+    "file": "cake-studio"
+  },
+  "blue-peony-bouquet": {
+    "width": 1122,
+    "height": 1402,
+    "file": "blue-peony-bouquet-studio"
+  },
+  "red-ivory-bouquet": {
+    "width": 1123,
+    "height": 1400,
+    "file": "red-ivory-bouquet-studio"
+  },
+  "sunflower-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "sunflower-bouquet-studio"
+  },
+  "peach-peony-bouquet": {
+    "width": 1086,
+    "height": 1448,
+    "file": "peach-peony-hero"
+  }
+}

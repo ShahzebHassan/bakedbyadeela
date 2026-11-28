@@ -75,3 +75,5 @@ Original JPEGs, copied without AI changes. All 17 supplied images archived in ..
 Homepage peach-peony-hero.jpg: AI-assisted lighting correction and warm ivory background cleanup of the client-supplied peach-peony-bouquet photo, requested 28 November. Original retained unchanged.
 
 Homepage flower-basket-hero.jpg: AI-assisted warm ivory background and tabletop cleanup of the supplied basket cake photo, requested 28 November to match the adjacent hero images. Original retained unchanged.
+
+Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivory background edits saved as *-studio.jpg. Originals retained unchanged. photo-edits.json maps source names to edited assets and their actual dimensions; the basket and peach peony gallery photographs reuse their approved hero edits. Portrait excluded.
