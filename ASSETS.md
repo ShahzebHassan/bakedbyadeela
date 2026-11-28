@@ -51,3 +51,23 @@ Original source mapping (archived in ../photo-edits-2026-11-24/originals):
 - dome-ruby: attachment 8b4f4cf0-c9d5-4b40-8008-06d5c60d75b8.jpg
 - large-berry: attachment 9e21877a-fdae-412f-a13f-55da9125b7ce.jpg
 - wedding-red-floral: attachment 1cb1adad-4b31-4427-ad83-c2ef369f6f01.jpg
+
+## Client photographs — 28 November 2026
+Original JPEGs, copied without AI changes. All 17 supplied images archived in ../client-photos-2026-11-28. The two social-media screenshots (7 and 13) are excluded from the public gallery because they contain interface overlays; image 14 provides a clean blue bouquet view.
+- 1: sunflower-bouquet.jpg — attachment d12c7fc9-9232-49ef-a928-2b58bb98e1b0
+- 2: peach-peony-bouquet.jpg — attachment 5634b498-1e52-467c-b3ee-02cf36e18918
+- 3: red-ivory-bouquet.jpg — attachment 5dfabce2-c67b-48a4-9685-8f4f22e630c4
+- 4: pink-rose-bouquet.jpg — attachment 6338d6a4-eacc-44b0-9fff-7172199ac07f
+- 5: lilac-bouquet-detail.jpg — attachment 356b4410-b936-43cf-9c19-a2b09280b339
+- 6: pastel-rose-bouquet.jpg — attachment fded7326-0340-47c8-b10e-cfe37380fb3f
+- 7: blue-bouquet-screen.jpg — attachment 2d683930-653a-48c1-b7c7-056ad62c8b8f
+- 8: bright-lily-bouquet.jpg — attachment 6d78a23f-243c-44e9-a241-37729ebdd7bb
+- 9: sunset-petite-bouquet.jpg — attachment 33fe2a95-dea3-4e7c-8ba9-636dc19c68fe
+- 10: jewel-bouquet-detail.jpg — attachment 01b5da97-5c20-4867-ae42-c8b9ca028334
+- 11: citrus-rose-bouquet.jpg — attachment a3ead325-6e59-4132-9c47-75e38d6b5736
+- 12: coral-garden-bouquet.jpg — attachment 337973d3-cbb6-4a96-b082-a41a3aac8e98
+- 13: navy-bouquet-screen.jpg — attachment fb8ba4c8-c0de-42a0-bd7f-fdc7909ce162
+- 14: blue-peony-bouquet.jpg — attachment ca56b2c1-4fb3-4ae8-bbd0-fc4ebaace2be
+- 15: buttercream-cupcakes.jpg — attachment baacfeb8-e9ca-49fb-9068-a2b381272e28
+- 16: dome-collection.jpg — attachment 1c0956f7-ca31-481b-9498-de9610f21b29
+- 17: flower-basket-cake.jpg — attachment f086bf1d-1547-4e3d-b751-e0baeb776058

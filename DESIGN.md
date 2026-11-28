@@ -165,3 +165,6 @@ Weddings: Dome bouquets, Wedding cakes, Large wedding bouquets. Cupcake bouquets
 
 ### Collection navigation dropdowns
 Weddings and Cupcake bouquets use native details/summary disclosures with their three named section links and a view-all link. Desktop supports hover and click; mobile uses tap-to-expand. Escape closes the active disclosure and returns focus to its summary. Panels match ivory/blush tokens, and only one opens at a time. Mobile navigation scrolls within the viewport.
+
+### Coach-led refinement — 28 November
+A single, restrained Cormorant wordmark replaces decorative initials, swashes and the star-like flower; header and footer now match. Hero uses three equal portrait frames with contain fitting, no overlaid navigation, in bouquet/wedding/celebration order matching the collections below. Collections use distinct photographs from hero. Descriptive location/product H1s, readable 16px body copy and expanded factual content support navigation and search understanding. Bouquet tiers are described by displayed floral detail; no unconfirmed package sizes/prices. Existing FAQ, enquiry, flavour links and accessible dropdowns preserved. Journal headings now answer product and ordering questions.

@@ -21,3 +21,6 @@ Python generates HTML into dist. CSS and JavaScript live in dist. Netlify build 
 
 ## 24 November collection update
 Client requested three Wedding sections (Dome bouquets, Wedding cakes, Large wedding bouquets) and three Cupcake bouquet sections (Standard, Premium, Luxury). Client authorised assigning designs by our judgement. Assignments are based on visible floral complexity, with no fixed price or portion claims. Client also requested brightness/background adjustments for nine supplied photographs; edited versions are kept separate from archived originals.
+
+## 28 November coach feedback
+Client supplied homepage copy confirms bespoke luxury floral cupcake bouquets and wedding cakes made in the Midlands, individually hand-piped buttercream flowers, and delivery from Birmingham across the West Midlands and beyond. No additional named delivery towns, prices, cupcake quantities or founding history confirmed. Coach recording transcript reviewed; private transcript kept outside public repository.
