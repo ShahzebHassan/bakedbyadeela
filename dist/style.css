@@ -122,3 +122,14 @@ p,dd{text-wrap:pretty}
  .tier-guide{grid-template-columns:1fr;gap:24px}
  .detail-hero h1{font-size:44px}
 }
+/* Three stable portrait slots share a gentle crossfade. */
+.hero-slot{position:relative;min-width:0;aspect-ratio:3/4;overflow:hidden;background:var(--ivory)}
+.hero-frame{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 900ms ease,visibility 900ms}
+.hero-frame.is-active{opacity:1;visibility:visible}
+.hero-frame figure,.hero-frame img{width:100%;height:100%;margin:0;object-fit:contain}
+.hero-controls{display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 20px;font-size:12px}
+.hero-controls[hidden]{display:none}
+.hero-controls button{border:1px solid var(--line);background:transparent;color:inherit;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
+.hero-controls button:hover{background:var(--blush)}
+.hero-controls button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.hero-frame{transition:none}}

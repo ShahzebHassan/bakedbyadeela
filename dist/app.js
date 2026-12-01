@@ -99,3 +99,41 @@ navDropdowns.forEach(dropdown=>{
   closeMenu();
  }));
 });
+const heroShow=document.querySelector('.home-slideshow');
+if(heroShow){
+ const controls=heroShow.querySelector('.hero-controls');
+ const pause=heroShow.querySelector('[data-hero-pause]');
+ const preference=matchMedia('(prefers-reduced-motion: reduce)');
+ let current=0,paused=preference.matches,busy=false,timer;
+ controls.hidden=false;
+ const sync=()=>{pause.textContent=paused?'Play slideshow':'Pause slideshow';};
+ const stop=()=>clearInterval(timer);
+ const start=()=>{stop();if(!paused&&!document.hidden)timer=setInterval(()=>show(current+1,false),6500);};
+ async function show(index,manual){
+  if(busy)return;
+  busy=true;
+  const next=(index+3)%3;
+  const frames=[...heroShow.querySelectorAll('[data-slide="'+next+'"]')];
+  try{
+   await Promise.all(frames.map(frame=>{const img=frame.querySelector('img');img.loading='eager';return img.decode();}));
+   heroShow.querySelectorAll('.hero-frame').forEach(frame=>{
+    const active=Number(frame.dataset.slide)===next;
+    frame.classList.toggle('is-active',active);frame.setAttribute('aria-hidden',String(!active));
+   });
+   current=next;
+   const status=heroShow.querySelector('[data-hero-status]');
+   status.setAttribute('aria-live',manual?'polite':'off');status.textContent=(current+1)+' / 3';
+  }catch(error){/* Keep the currently visible photographs if another image cannot load. */}
+  busy=false;
+ }
+ controls.querySelector('[data-hero-prev]').addEventListener('click',()=>{show(current-1,true);start();});
+ controls.querySelector('[data-hero-next]').addEventListener('click',()=>{show(current+1,true);start();});
+ pause.addEventListener('click',()=>{paused=!paused;sync();start();});
+ heroShow.addEventListener('pointerenter',stop);
+ heroShow.addEventListener('pointerleave',start);
+ heroShow.addEventListener('focusin',stop);
+ heroShow.addEventListener('focusout',event=>{if(!heroShow.contains(event.relatedTarget))start();});
+ document.addEventListener('visibilitychange',start);
+ preference.addEventListener('change',event=>{paused=event.matches;sync();start();});
+ sync();start();
+}

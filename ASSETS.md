@@ -77,3 +77,5 @@ Homepage peach-peony-hero.jpg: AI-assisted lighting correction and warm ivory ba
 Homepage flower-basket-hero.jpg: AI-assisted warm ivory background and tabletop cleanup of the supplied basket cake photo, requested 28 November to match the adjacent hero images. Original retained unchanged.
 
 Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivory background edits saved as *-studio.jpg. Originals retained unchanged. photo-edits.json maps source names to edited assets and their actual dimensions; the basket and peach peony gallery photographs reuse their approved hero edits. Portrait excluded.
+
+1 December homepage slideshow: opening set uses the approved wedding-studio, blush-bouquet-studio and cake-studio edits of the supplied designs. Remaining unique supplied photos rotate in two further sets; duplicated basket upload appears once. New burgundy-cupcake-hero and floral-book-cake-hero assets use AI-assisted brightness and ivory background cleanup from attachments e80de520 and 464edf7e. Existing approved edits reused for the other photographs.
