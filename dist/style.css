@@ -128,3 +128,4 @@ p,dd{text-wrap:pretty}
 .hero-frame.is-active{opacity:1;visibility:visible}
 .hero-frame figure,.hero-frame img{width:100%;height:100%;margin:0;object-fit:contain}
 @media(prefers-reduced-motion:reduce){.hero-frame{transition:none}}
+.hero-frame img[src="assets/homepage-domes-portrait.jpg"]{object-fit:cover;object-position:center}

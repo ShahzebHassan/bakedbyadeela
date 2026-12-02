@@ -81,3 +81,5 @@ Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivo
 1 December homepage slideshow: opening set uses the approved wedding-studio, blush-bouquet-studio and cake-studio edits of the supplied designs. Remaining unique supplied photos rotate in two further sets; duplicated basket upload appears once. New burgundy-cupcake-hero and floral-book-cake-hero assets use AI-assisted brightness and ivory background cleanup from attachments e80de520 and 464edf7e. Existing approved edits reused for the other photographs.
 
 1 December revision: homepage-original-1 through 9 are unedited copies of the nine unique supplied photographs, with original backgrounds restored. Opening order: pink bouquet, red wedding display, lilac fairy cake. Automatic slideshow controls removed at client request; reduced-motion preference respected.
+
+2 December: homepage-domes-portrait.jpg uses the fourth supplied original photograph (1f2fe344-2ae6-40ee-9796-1e58ccfcb87e). A centred CSS cover crop fills the existing portrait slot without changing the original background or stretching the image.
