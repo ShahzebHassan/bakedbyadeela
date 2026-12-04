@@ -18,7 +18,7 @@ def photo(name,alt,cls='',eager=False):
     sizes.update({'flower-basket-hero': [1086, 1448], 'peach-peony-hero': [1086, 1448], 'citrus-rose-bouquet': [1200, 1600], 'coral-garden-bouquet': [1179, 1557], 'jewel-bouquet-detail': [1200, 1600], 'buttercream-cupcakes': [1536, 2048], 'pink-rose-bouquet': [1200, 1600], 'pastel-rose-bouquet': [1200, 1600], 'lilac-bouquet-detail': [1200, 1600], 'bright-lily-bouquet': [1200, 1600], 'dome-collection': [1631, 1600], 'sunflower-bouquet': [1200, 1600], 'flower-basket-cake': [1200, 1600], 'blue-peony-bouquet': [1640, 2048], 'red-ivory-bouquet': [1170, 1457], 'sunset-petite-bouquet': [1200, 1600], 'peach-peony-bouquet': [1200, 1600]})
     sizes.update({'burgundy-cupcake-hero':(1086,1448),'floral-book-cake-hero':(1086,1448)})
     sizes.update(json.loads((ROOT / 'homepage-photo-sizes.json').read_text(encoding='utf-8-sig')))
-    sizes.update({'collection-peach-bouquet':(1200,1600),'collection-floral-cake':(1200,1600)})
+    sizes.update({'collection-wedding-original':(1200,1600),'collection-peach-bouquet':(1200,1600),'collection-floral-cake':(1200,1600)})
     width,height=sizes.get(name,(1536,2048))
     if name in PHOTO_EDITS:
         edit = PHOTO_EDITS[name]
@@ -62,8 +62,8 @@ def page(filename,title,desc,body,noindex=False):
 
 collections=[
  ('collection-peach-bouquet','bouquets.html','Cupcake bouquets','Our cupcake bouquet collection features three distinct styles—Standard, Premium, and Luxury—each showcasing its own bespoke floral arrangement, intricate detailing, and curated colour palette. With a variety of sizes available in every style, you can easily tailor the design and scale of your bouquet to perfectly suit your personal taste and the occasion.'),
- ('collection-floral-cake','celebration-cakes.html','Celebration cakes','Floral celebration cakes for birthdays and meaningful milestones. Choose a garden-inspired design, then discuss the flowers, flavours and finishing details with Adeela.'),
- ('large-berry','weddings.html','Wedding cakes & bouquets','Explore floral wedding cakes, rounded dome bouquets and large cupcake displays. Share your venue and colours to begin planning a design for your wedding.')
+ ('collection-wedding-original','weddings.html','Wedding cakes & bouquets','Explore floral wedding cakes, rounded dome bouquets and large cupcake displays. Share your venue and colours to begin planning a design for your wedding.'),
+ ('collection-floral-cake','celebration-cakes.html','Celebration cakes','Floral celebration cakes for birthdays and meaningful milestones. Choose a garden-inspired design, then discuss the flowers, flavours and finishing details with Adeela.')
 ]
 cards=''
 for im,url,title,copy in collections:
