@@ -148,3 +148,17 @@ p,dd{text-wrap:pretty}
 .bouquet-detail figure img{height:auto;object-fit:contain}
 .bouquet-detail .bouquet-availability{font-weight:600;color:var(--ink)}
 .bouquet-detail .button{margin-top:12px}
+
+/* Direct entry to the document-defined bouquet collections. */
+.bouquet-opening{padding-top:44px;padding-bottom:12px;text-align:center}
+.bouquet-opening h1{font-size:clamp(42px,4.5vw,64px);margin:0;text-wrap:balance}
+.bouquet-opening+.collection-jump{padding-top:20px;padding-bottom:26px}
+.bouquet-opening~.bouquet-detail{padding-top:48px;padding-bottom:56px}
+.bouquet-detail{scroll-margin-top:24px}
+@media(max-width:700px){
+ .bouquet-opening{padding-top:30px;padding-bottom:8px}
+ .bouquet-opening+.collection-jump{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:8px 18px;padding-top:10px;padding-bottom:18px}
+ .bouquet-opening+.collection-jump a{font-size:20px;min-height:44px;border:0;gap:5px}
+ .bouquet-opening+.collection-jump .arrow{width:14px;height:14px}
+ .bouquet-opening~.bouquet-detail{padding-top:28px;padding-bottom:40px}
+}
