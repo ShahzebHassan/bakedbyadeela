@@ -141,3 +141,10 @@ p,dd{text-wrap:pretty}
  .header-inner{padding-top:12px;padding-bottom:12px}
  #collections{padding-top:24px}
 }
+
+/* Supplied bouquet collections: preserve each original photograph in full. */
+.bouquet-detail .split{align-items:center}
+.bouquet-detail figure{aspect-ratio:auto}
+.bouquet-detail figure img{height:auto;object-fit:contain}
+.bouquet-detail .bouquet-availability{font-weight:600;color:var(--ink)}
+.bouquet-detail .button{margin-top:12px}

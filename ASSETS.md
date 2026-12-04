@@ -87,3 +87,5 @@ Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivo
 4 December: adeela-floral-logo.png is an AI-assisted transparent-background preparation of the supplied Baked By Adeela floral logo (64272791). collection-peach-bouquet.jpg and collection-floral-cake.jpg are unchanged copies of supplied photographs 47e2e264 and bfe66e50. Existing large-berry wedding photo retained.
 
 5 December: collection-wedding-original.jpg restores the unchanged client photo 9e21877a with its natural venue background. Wedding collection card restored to the centre position.
+
+5 December: standard-bouquet-supplied.jpg, premium-bouquet-supplied.jpg and luxury-bouquet-supplied.jpg are unchanged embedded photographs extracted from the client-supplied standard bouquet.docx, Premium Bouquet.docx and Luxury Cupcake Bouquet.docx respectively. Collection descriptions, sizes and presentation details now follow those documents. Original backgrounds preserved; no prices supplied.
