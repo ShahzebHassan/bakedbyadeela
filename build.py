@@ -22,6 +22,11 @@ def photo(name,alt,cls='',eager=False):
     sizes.update({'standard-bouquet-supplied':(1595,1702),'premium-bouquet-supplied':(1708,2048),'luxury-bouquet-supplied':(1704,2048)})
     if name in ('collection-peach-bouquet','collection-wedding-original','collection-floral-cake'):
         return f'<figure class="{cls}"><img src="assets/{name}-enhanced-1440.jpg" srcset="assets/{name}-enhanced-960.jpg 960w, assets/{name}-enhanced-1440.jpg 1440w, assets/{name}-enhanced-2880.jpg 2880w" sizes="(max-width:700px) calc(100vw - 46px), (max-width:1340px) calc((100vw - 120px)/3), 407px" alt="{escape(alt)}" width="2880" height="3840" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async"></figure>'
+    hero_sizes=json.loads((ROOT / 'hero-enhanced-sizes.json').read_text(encoding='utf-8-sig'))
+    if name in hero_sizes:
+        source_width,source_height=hero_sizes[name]
+        height=round(2160*source_height/source_width)
+        return f'<figure class="{cls}"><img src="assets/{name}-hd-1440.jpg" srcset="assets/{name}-hd-960.jpg 960w, assets/{name}-hd-1440.jpg 1440w, assets/{name}-hd-2160.jpg 2160w" sizes="(max-width:700px) calc((100vw - 28px)/3), (max-width:1600px) calc((100vw - 60px)/3), 500px" alt="{escape(alt)}" width="2160" height="{height}" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async"></figure>'
     width,height=sizes.get(name,(1536,2048))
     if name in PHOTO_EDITS:
         edit = PHOTO_EDITS[name]
