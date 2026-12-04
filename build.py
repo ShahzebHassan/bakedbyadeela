@@ -20,6 +20,8 @@ def photo(name,alt,cls='',eager=False):
     sizes.update(json.loads((ROOT / 'homepage-photo-sizes.json').read_text(encoding='utf-8-sig')))
     sizes.update({'collection-wedding-original':(1200,1600),'collection-peach-bouquet':(1200,1600),'collection-floral-cake':(1200,1600)})
     sizes.update({'standard-bouquet-supplied':(1595,1702),'premium-bouquet-supplied':(1708,2048),'luxury-bouquet-supplied':(1704,2048)})
+    if name in ('collection-peach-bouquet','collection-wedding-original','collection-floral-cake'):
+        return f'<figure class="{cls}"><img src="assets/{name}-enhanced-1440.jpg" srcset="assets/{name}-enhanced-960.jpg 960w, assets/{name}-enhanced-1440.jpg 1440w, assets/{name}-enhanced-2880.jpg 2880w" sizes="(max-width:700px) calc(100vw - 46px), (max-width:1340px) calc((100vw - 120px)/3), 407px" alt="{escape(alt)}" width="2880" height="3840" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async"></figure>'
     width,height=sizes.get(name,(1536,2048))
     if name in PHOTO_EDITS:
         edit = PHOTO_EDITS[name]

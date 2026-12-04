@@ -89,3 +89,5 @@ Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivo
 5 December: collection-wedding-original.jpg restores the unchanged client photo 9e21877a with its natural venue background. Wedding collection card restored to the centre position.
 
 5 December: standard-bouquet-supplied.jpg, premium-bouquet-supplied.jpg and luxury-bouquet-supplied.jpg are unchanged embedded photographs extracted from the client-supplied standard bouquet.docx, Premium Bouquet.docx and Luxury Cupcake Bouquet.docx respectively. Collection descriptions, sizes and presentation details now follow those documents. Original backgrounds preserved; no prices supplied.
+
+5 December: collection-peach-bouquet, collection-wedding-original and collection-floral-cake now have AI-assisted clarity/exposure enhancements, retaining their original scene and composition. Enhanced derivatives exported at 960x1280, 1440x1920 and 2880x3840 with responsive srcset. The 3840px files are upscaled exports, not native 4K captures. Unedited source photographs retained.
