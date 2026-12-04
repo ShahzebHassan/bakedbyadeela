@@ -1,3 +1,4 @@
+function onMediaChange(query,handler){if(query.addEventListener)query.addEventListener('change',handler);else query.addListener(handler)}
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 function closeMenu(){document.querySelectorAll('.nav-dropdown[open]').forEach(item=>item.open=false);nav?.classList.remove('open');menuButton?.setAttribute('aria-expanded','false');menuButton?.setAttribute('aria-label','Open navigation')}
@@ -10,7 +11,7 @@ document.addEventListener('keydown',e=>{
  else document.querySelectorAll('.nav-dropdown[open]').forEach(item=>item.open=false);
 });
 document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu()});
-matchMedia('(min-width:1181px)').addEventListener('change',e=>{if(e.matches)closeMenu()});
+onMediaChange(matchMedia('(min-width:1181px)'),e=>{if(e.matches)closeMenu()});
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('.flavour').forEach(item=>{item.hidden=button.dataset.filter!=='all'&&item.dataset.category!==button.dataset.filter;if(!item.hidden)count++});document.querySelector('#filter-status').textContent=`${count} flavour ideas shown`;}));
 const form=document.querySelector('#enquiry-form');
 if(form){
@@ -71,7 +72,7 @@ if(!motionPreference.matches && 'IntersectionObserver' in window){
       revealObserver.observe(item);
     });
   });
-  motionPreference.addEventListener('change',event=>{
+  onMediaChange(motionPreference,event=>{
     if(event.matches){
       revealObserver.disconnect();
       document.querySelectorAll('.portfolio-arrive').forEach(item=>item.classList.remove('portfolio-arrive'));
@@ -102,28 +103,40 @@ navDropdowns.forEach(dropdown=>{
 const heroShow=document.querySelector('.home-slideshow');
 if(heroShow){
  const preference=matchMedia('(prefers-reduced-motion: reduce)');
- let current=0,busy=false,timer;
+ const mobile=matchMedia('(max-width:700px)');
+ const slots=[...heroShow.querySelectorAll('.hero-slot')];
+ const ordered=[0,1,2].flatMap(slide=>slots.map(slot=>slot.querySelector('[data-slide="'+slide+'"]')));
+ let current=0,busy=false,timer,generation=0;
  const stop=()=>clearInterval(timer);
+ function show(){
+  ordered.forEach((frame,index)=>{
+   const active=mobile.matches?index===current:Math.floor(index/3)===Math.floor(current/3);
+   frame.classList.toggle('is-active',active);
+   frame.classList.toggle('is-mobile-active',mobile.matches&&active);
+   frame.setAttribute('aria-hidden',String(!active));
+  });
+ }
+ async function ready(img){
+  img.loading='eager';
+  if(img.decode){await img.decode();return;}
+  if(img.complete){if(!img.naturalWidth)throw new Error('Image unavailable');return;}
+  await new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});});
+ }
  async function advance(){
   if(busy)return;
   busy=true;
-  const next=(current+1)%3;
+  const run=generation;
+  const next=mobile.matches?(current+1)%9:(Math.floor(current/3)*3+3)%9;
   try{
-   const frames=[...heroShow.querySelectorAll('[data-slide="'+next+'"]')];
-   await Promise.all(frames.map(frame=>{const img=frame.querySelector('img');img.loading='eager';return img.decode();}));
-   if(!document.hidden){
-    heroShow.querySelectorAll('.hero-frame').forEach(frame=>{
-     const active=Number(frame.dataset.slide)===next;
-     frame.classList.toggle('is-active',active);
-     frame.setAttribute('aria-hidden',String(!active));
-    });
-    current=next;
-   }
-  }catch(error){/* Keep the current photographs when the next set cannot load. */}
-  busy=false;
+   const targets=mobile.matches?[ordered[next]]:ordered.slice(next,next+3);
+   await Promise.all(targets.map(frame=>ready(frame.querySelector('img'))));
+   if(!document.hidden&&run===generation){current=next;show();}
+  }catch(error){/* Retain the visible photograph if the next image cannot load. */}
+  finally{busy=false;}
  }
- const start=()=>{stop();if(!document.hidden&&!preference.matches)timer=setInterval(advance,6500);};
+ function start(){stop();if(!document.hidden&&!preference.matches)timer=setInterval(advance,6500);}
  document.addEventListener('visibilitychange',start);
- preference.addEventListener('change',start);
- start();
+ onMediaChange(preference,start);
+ onMediaChange(mobile,()=>{generation++;current=0;show();start();});
+ show();start();
 }

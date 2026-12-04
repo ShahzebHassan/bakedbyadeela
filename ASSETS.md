@@ -93,3 +93,5 @@ Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivo
 5 December: collection-peach-bouquet, collection-wedding-original and collection-floral-cake now have AI-assisted clarity/exposure enhancements, retaining their original scene and composition. Enhanced derivatives exported at 960x1280, 1440x1920 and 2880x3840 with responsive srcset. The 3840px files are upscaled exports, not native 4K captures. Unedited source photographs retained.
 
 5 December: all nine homepage slideshow photos (homepage-original-1 through 8 and homepage-domes-portrait) received AI-assisted photographic clarity and exposure enhancement, retaining the original scenes. Responsive HD derivatives exported at 960, 1440 and 2160 pixels wide, preserving each enhanced image aspect ratio. Larger files are upscaled exports, not native high-resolution captures. Source originals and existing slideshow order/timing retained.
+
+Luxury design choices: luxury-pink-roses.jpg and luxury-burgundy-peonies.jpg are unchanged copies of client uploads 8f75b590 and 8a596d0f. Both displayed in the Luxury design selection, with separate enquiry links.

@@ -162,3 +162,23 @@ p,dd{text-wrap:pretty}
  .bouquet-opening+.collection-jump .arrow{width:14px;height:14px}
  .bouquet-opening~.bouquet-detail{padding-top:28px;padding-bottom:40px}
 }
+
+/* Reserve photo height even in mobile browsers without aspect-ratio support. */
+.hero-slot{aspect-ratio:auto}
+.hero-slot::before{content:"";display:block;padding-top:133.333333%}
+.hero-frame img[src*="homepage-domes-portrait"]{object-fit:cover;object-position:center}
+.luxury-design-preview{display:block;min-width:0}
+.luxury-design-preview>.text-link{margin-top:16px}
+.luxury-designs{padding-top:48px;scroll-margin-top:24px}
+.luxury-designs .product-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.luxury-designs .product figure{aspect-ratio:auto}
+.luxury-designs .product img{height:auto;object-fit:contain}
+@media(max-width:700px){
+ .hero-portraits{display:block;position:relative;width:100%}
+ .hero-portraits::before{content:"";display:block;padding-top:133.333333%}
+ .hero-slot{position:absolute;inset:0;background:transparent}
+ .hero-slot::before{display:none}
+ .hero-frame.is-active{opacity:0;visibility:hidden}
+ .hero-frame.is-mobile-active{opacity:1;visibility:visible}
+ .luxury-designs .product-gallery{grid-template-columns:1fr}
+}
