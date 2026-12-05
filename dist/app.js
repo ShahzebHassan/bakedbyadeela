@@ -109,6 +109,11 @@ if(heroShow){
  let current=0,busy=false,timer,generation=0;
  const stop=()=>clearInterval(timer);
  function show(){
+  const group=Math.floor(current/3);
+  slots.forEach(slot=>{
+   const img=slot.querySelector('[data-slide="'+group+'"] img');
+   slot.style.setProperty('--photo-ratio',Number(img.getAttribute('width'))/Number(img.getAttribute('height')));
+  });
   ordered.forEach((frame,index)=>{
    const active=mobile.matches?index===current:Math.floor(index/3)===Math.floor(current/3);
    frame.classList.toggle('is-active',active);

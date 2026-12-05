@@ -260,3 +260,29 @@ p,dd{text-wrap:pretty}
  .bouquets-page .luxury-catalog .product-caption{display:flex;font-size:28px}
 }
 @media(max-width:359px){.bouquets-page .priced-gallery{grid-template-columns:1fr}}
+
+/* Match each desktop column to its photograph; keep spare space outside the group. */
+@media(min-width:701px){
+ .home-page .hero-portraits{--hero-height:min(calc(100vw / 2.625),561.52381px);display:flex;justify-content:center;gap:6px;height:var(--hero-height)}
+ .home-page .hero-slot{flex:0 0 auto;width:calc(var(--hero-height) * var(--photo-ratio,.75));height:100%}
+ .home-page .hero-slot::before{display:none}
+}
+
+/* Collection introductions retain the original large featured photographs. */
+.bouquet-feature{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.bouquet-feature>figure{aspect-ratio:4/5;background:var(--ivory)}
+.bouquet-feature>figure img{width:100%;height:100%;object-fit:contain}
+.bouquet-feature-copy h2{font-size:clamp(38px,3.6vw,52px);margin-bottom:22px}
+.bouquet-feature-copy p{font-size:15px;max-width:65ch}
+.bouquet-feature-copy .bouquet-availability{font-weight:600}
+.bouquet-feature-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;margin-top:24px}
+.bouquet-feature-actions .text-link{min-height:44px;display:inline-flex;align-items:center}
+.bouquet-feature+.bouquet-catalog{margin-top:54px}
+@media(max-width:1000px){.bouquet-feature{gap:32px}}
+@media(max-width:700px){
+ .bouquet-feature{grid-template-columns:1fr;gap:28px}
+ .bouquet-feature>figure{max-height:540px}
+ .bouquet-feature-copy h2{font-size:40px}
+ .bouquet-feature-actions{align-items:flex-start;flex-direction:column;gap:12px}
+ .bouquet-feature+.bouquet-catalog{margin-top:40px}
+}
