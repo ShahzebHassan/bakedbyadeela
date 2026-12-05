@@ -1,0 +1,15 @@
+{
+  "surface": "/bouquets",
+  "mode": "Persuade",
+  "scope": "Refine the existing floral catalogue browsing and enquiry flow while retaining supplied products, prices, copy and visual identity.",
+  "decisions": [
+    "Lead with the product galleries rather than repeated introductory photos.",
+    "Keep a sticky anchor menu for Standard, Premium and Luxury, with confirmed starting prices.",
+    "Keep supplied wrapping and presentation copy in native expandable details.",
+    "Use two-column mobile product galleries above 359px and a single-column Luxury gallery.",
+    "Preserve full photographs and design-specific enquiry links.",
+    "All sections and product links remain usable without JavaScript."
+  ],
+  "verification": "WebKit at 390, 768 and 1440px; all 23 products, anchor offsets, active menu, keyboard disclosures, images and Luxury enquiry prefilling; no-JavaScript catalogue and site link validation passed.",
+  "publication": "User approved publication of the bouquets UX improvements and homepage photo alignment fix on 5 December 2026."
+}

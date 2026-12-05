@@ -128,7 +128,7 @@ p,dd{text-wrap:pretty}
 .hero-frame.is-active{opacity:1;visibility:visible}
 .hero-frame figure,.hero-frame img{width:100%;height:100%;margin:0;object-fit:contain}
 @media(prefers-reduced-motion:reduce){.hero-frame{transition:none}}
-.hero-frame img[src="assets/homepage-domes-portrait.jpg"]{object-fit:cover;object-position:center}
+
 /* Supplied floral identity and the photo-led collections section. */
 .brand.floral-brand{width:195px;display:block;line-height:1}
 .floral-brand img{width:100%;height:auto;display:block;object-fit:contain}
@@ -165,8 +165,8 @@ p,dd{text-wrap:pretty}
 
 /* Reserve photo height even in mobile browsers without aspect-ratio support. */
 .hero-slot{aspect-ratio:auto}
-.hero-slot::before{content:"";display:block;padding-top:133.333333%}
-.hero-frame img[src*="homepage-domes-portrait"]{object-fit:cover;object-position:center}
+.hero-slot::before{content:"";display:block;padding-top:114.285714%}
+
 .luxury-design-preview{display:block;min-width:0}
 .luxury-design-preview>.text-link{margin-top:16px}
 .luxury-designs{padding-top:48px;scroll-margin-top:24px}
@@ -177,7 +177,7 @@ p,dd{text-wrap:pretty}
 .luxury-designs .product-caption{align-items:center}
 @media(max-width:700px){
  .hero-portraits{display:block;position:relative;width:100%}
- .hero-portraits::before{content:"";display:block;padding-top:133.333333%}
+ .hero-portraits::before{content:"";display:block;padding-top:114.285714%}
  .hero-slot{position:absolute;inset:0;background:transparent}
  .hero-slot::before{display:none}
  .hero-frame.is-active{opacity:0;visibility:hidden}
@@ -195,3 +195,68 @@ p,dd{text-wrap:pretty}
 .product-details{display:flex;justify-content:space-between;gap:12px;padding-top:8px;font:14px/1.5 var(--sans);color:var(--muted)}
 .priced-gallery{row-gap:42px}
 @media(max-width:700px){.bouquet-designs{padding-top:32px}.product-details{font-size:15px}}
+
+/* All homepage photographs stay uncropped, including their hover state. */
+.home-page main img{object-fit:contain;object-position:center;transform:none}
+.home-page .hero-frame img{width:100%;height:100%;object-fit:contain;transform:none}
+.home-page .hero-frame figure{background:var(--ivory)}
+
+/* Bouquet browsing: collection choices stay nearby; designs lead the page. */
+.bouquet-introduction{padding:48px 0 42px}
+.bouquet-introduction .wrap{display:flex;align-items:center;justify-content:space-between;gap:48px}
+.bouquet-introduction h1{font-size:clamp(40px,4.5vw,64px);margin:0;max-width:650px}
+.bouquet-introduction p{max-width:350px;margin:0;font-size:16px}
+.bouquet-nav{position:sticky;top:0;z-index:9;background:var(--ivory);border-bottom:1px solid var(--line)}
+.bouquet-nav .wrap{display:grid;grid-template-columns:repeat(3,1fr);max-width:1000px}
+.bouquet-nav a{display:flex;align-items:baseline;justify-content:center;gap:12px;padding:18px 8px 15px;border-bottom:3px solid transparent;min-height:68px}
+.bouquet-nav a>span{font:26px/1.2 var(--serif)}
+.bouquet-nav small{font-size:12px;color:var(--muted)}
+.bouquet-nav a:hover,.bouquet-nav a[aria-current="location"]{border-bottom-color:var(--rose);background:var(--pink)}
+.bouquet-collection{scroll-margin-top:76px;padding:44px 0 64px}
+.bouquet-collection+.bouquet-collection{border-top:1px solid var(--line)}
+.bouquet-collection-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:32px}
+.bouquet-collection-heading h2{font-size:clamp(36px,3.6vw,50px);margin-bottom:12px}
+.bouquet-collection-heading p{max-width:650px;font-size:16px;margin:0}
+.bouquet-collection-heading>.text-link{flex-shrink:0;min-height:44px}
+.bouquet-description{margin:16px 0 0;max-width:760px}
+.bouquet-description summary{cursor:pointer;min-height:44px;padding:10px 0;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.bouquet-description>div{padding:12px 0;font-size:15px;max-width:70ch}
+.bouquet-catalog{scroll-margin-top:90px;margin-top:24px}
+.collection-pricing{font-size:13px;color:var(--muted);margin-bottom:20px}
+.bouquets-page .product-gallery{gap:32px 28px;align-items:start}
+.bouquets-page .product figure{aspect-ratio:4/5;background:var(--paper);flex-shrink:0}
+.bouquets-page .product img{height:100%;width:100%;object-fit:contain;transform:none}
+.bouquets-page .product-caption{font-size:28px;flex:0 0 auto;align-items:baseline;min-height:0;gap:10px}
+.bouquets-page .product-action{min-height:44px;align-items:center}
+.bouquets-page .product-details{font-variant-numeric:tabular-nums;padding-top:2px}
+.bouquets-page .luxury-catalog .product-gallery{max-width:960px;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr))}
+.bouquets-page .luxury-catalog .product figure{aspect-ratio:7/8}
+.bouquets-page .luxury-catalog .product-action{font-size:13px}
+@media(max-width:1000px){
+ .bouquet-introduction .wrap{display:block}
+ .bouquet-introduction p{max-width:550px;margin-top:22px}
+ .bouquet-collection-heading{display:block}
+ .bouquet-collection-heading>.text-link{margin-top:14px}
+ .bouquet-nav a{display:block;text-align:center}
+ .bouquet-nav small{display:block;margin-top:4px}
+ .bouquet-collection{scroll-margin-top:100px}
+ .bouquet-catalog{scroll-margin-top:100px}
+ .bouquets-page .product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .bouquet-introduction{padding:30px 0}
+ .bouquet-introduction p{font-size:15px}
+ .bouquet-nav .wrap{padding:0 12px}
+ .bouquet-nav a{padding:12px 4px 10px}
+ .bouquet-nav a>span{font-size:23px}
+ .bouquet-nav small{font-size:11px}
+ .bouquet-collection{padding:32px 0 42px}
+ .bouquet-collection-heading p{font-size:15px}
+ .bouquets-page .product-gallery{gap:28px 16px}
+ .bouquets-page .product-caption{display:block;padding-top:12px;font-size:23px;line-height:1.15}
+ .bouquets-page .product-action{display:flex;font:12px var(--sans);margin-top:4px;min-height:44px}
+ .bouquets-page .product-details{display:flex;flex-direction:column;gap:0;font-size:13px;line-height:1.6}
+ .bouquets-page .luxury-catalog .product-gallery{grid-template-columns:1fr}
+ .bouquets-page .luxury-catalog .product-caption{display:flex;font-size:28px}
+}
+@media(max-width:359px){.bouquets-page .priced-gallery{grid-template-columns:1fr}}

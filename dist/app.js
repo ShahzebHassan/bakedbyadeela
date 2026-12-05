@@ -140,3 +140,22 @@ if(heroShow){
  onMediaChange(mobile,()=>{generation++;current=0;show();start();});
  show();start();
 }
+
+// Keep the in-page collection menu in sync with the visitor's position.
+const bouquetNav=document.querySelector('.bouquet-nav');
+if(bouquetNav){
+ const links=[...bouquetNav.querySelectorAll('a')];
+ const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+ let scheduled=false;
+ const markCollection=()=>{
+  const edge=bouquetNav.getBoundingClientRect().height+72;
+  let active=0;
+  sections.forEach((section,index)=>{if(section.getBoundingClientRect().top<=edge)active=index;});
+  links.forEach((a,index)=>{if(index===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
+  scheduled=false;
+ };
+ window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(markCollection);}},{passive:true});
+ window.addEventListener('resize',markCollection);
+ window.addEventListener('load',markCollection);
+ markCollection();
+}
