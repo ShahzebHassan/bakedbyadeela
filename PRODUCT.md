@@ -24,3 +24,6 @@ Client requested three Wedding sections (Dome bouquets, Wedding cakes, Large wed
 
 ## 28 November coach feedback
 Client supplied homepage copy confirms bespoke luxury floral cupcake bouquets and wedding cakes made in the Midlands, individually hand-piped buttercream flowers, and delivery from Birmingham across the West Midlands and beyond. No additional named delivery towns, prices, cupcake quantities or founding history confirmed. Coach recording transcript reviewed; private transcript kept outside public repository.
+
+## December catalogue update
+Supplied documents confirm starting prices for nine Standard and twelve clearly matched Premium designs. Standard neutral-background edits and ordering from smaller to larger were requested in the document. Sweet Success has no confirmed bloom count. Premium Sweet Lilies (19 blooms, from £220) and an unlabelled red-rose photo await clarification. Wedding Dome bouquets contain 50 cupcakes; Large Wedding Bouquets range from 80 to 200 blooms. Eight celebration photos were supplied without prices. Further wedding photos and flavours are still to come.

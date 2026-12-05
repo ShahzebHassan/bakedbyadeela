@@ -95,3 +95,11 @@ Remaining product photographs, 28 November: 21 AI-assisted lighting and warm ivo
 5 December: all nine homepage slideshow photos (homepage-original-1 through 8 and homepage-domes-portrait) received AI-assisted photographic clarity and exposure enhancement, retaining the original scenes. Responsive HD derivatives exported at 960, 1440 and 2160 pixels wide, preserving each enhanced image aspect ratio. Larger files are upscaled exports, not native high-resolution captures. Source originals and existing slideshow order/timing retained.
 
 Luxury design choices: luxury-pink-roses.jpg and luxury-burgundy-peonies.jpg are unchanged copies of client uploads 8f75b590 and 8a596d0f. Both displayed in the Luxury design selection, with separate enquiry links.
+
+## December supplied catalogue
+
+Standard originals came from `standard pictures with prices.docx`; neutral-background versions are `dist/assets/standard-design-1.jpg` through `standard-design-9.jpg`. The built-in image generation tool was used, followed only by JPEG export. Prompt for each: Edit this exact product photograph for a bakery catalogue. Preserve the exact cupcake bouquet, every flower, petal, colour, cupcake count, wrapping, clear dotted cellophane and ribbon. Replace only the surrounding background with a seamless light warm ivory studio backdrop, softly lit with a natural faint shadow. Keep original camera angle and arrangement. No redesign, no added flowers, no text or social media interface. Portrait image, complete existing bouquet framed neatly with modest margins.
+
+Premium originals are `dist/assets/premium-design-1.jpg` through `premium-design-13.jpg`, exported from the supplied Premium document. Celebration originals are `dist/assets/celebration-design-1.jpg` through `celebration-design-8.jpg`, exported from the supplied celebration document. `catalog.json` stores the supplied names, counts and starting prices; `catalog-photo-sizes.json` stores intrinsic dimensions.
+
+Pending clarification: Premium image 6 is an unlabelled red-rose bouquet; Sweet Lilies 19 blooms from £220 has no unambiguous photo. Neither is assigned a guessed photo/price. Standard Sweet Success is listed from £65 without an advertised bloom count because none was supplied.

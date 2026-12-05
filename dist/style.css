@@ -184,3 +184,14 @@ p,dd{text-wrap:pretty}
  .hero-frame.is-mobile-active{opacity:1;visibility:visible}
  .luxury-designs .product-gallery{grid-template-columns:1fr}
 }
+
+/* Supplied designs and starting prices, with consistently sized photographs. */
+.bouquet-designs{padding-top:48px}
+.bouquet-designs .product figure,.celebration-gallery .product figure{aspect-ratio:3/4;background:var(--paper)}
+.bouquet-designs .product img,.celebration-gallery .product img{width:100%;height:100%;object-fit:contain}
+.priced-gallery .product-caption{flex:0 0 auto;align-items:baseline}
+.priced-gallery .product figure{flex-shrink:0}
+#standard-designs .product img{object-fit:cover}
+.product-details{display:flex;justify-content:space-between;gap:12px;padding-top:8px;font:14px/1.5 var(--sans);color:var(--muted)}
+.priced-gallery{row-gap:42px}
+@media(max-width:700px){.bouquet-designs{padding-top:32px}.product-details{font-size:15px}}

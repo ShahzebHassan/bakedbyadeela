@@ -1,0 +1,37 @@
+{
+  "standard": [
+    [1, "Cool Breeze", 7, 65],
+    [2, "Spring Morning", 7, 65],
+    [6, "Sunshine", 7, 65],
+    [7, "Dusky", 7, 60],
+    [8, "Summer Glow", 7, 65],
+    [9, "Serene", 7, 65],
+    [5, "Sweet Success", null, 65],
+    [3, "Blush", 12, 100],
+    [4, "Summer Garden", 19, 170]
+  ],
+  "premium": [
+    [10, "Sweet Dream", 7, 80],
+    [1, "Floral Fantasy", 12, 140],
+    [3, "Love Hearts", 12, 120],
+    [4, "Sunflower Garden", 12, 130],
+    [5, "Fresh Meadow", 12, 135],
+    [7, "Citrus Bliss", 12, 125],
+    [8, "Peony Paradise", 12, 135],
+    [9, "Country Spring Bloom", 12, 135],
+    [11, "Sweet Lilies", 12, 130],
+    [2, "Bluebells and Pearls", 19, 210],
+    [12, "Blue Jewel", 19, 200],
+    [13, "Exotic Bloom Luxe", 19, 220]
+  ],
+  "celebration": [
+    [1, "Floral book cake", "Open-book celebration cake decorated with pink buttercream flowers"],
+    [2, "Wrapped bouquet cake", "Pale yellow bouquet-shaped cake with delicate pastel flowers"],
+    [3, "Fairy garden cake", "Lilac fairy garden cake with buttercream flowers and fairy decorations"],
+    [4, "Buttercream flower basket", "Basketweave cake filled with pastel buttercream flowers"],
+    [5, "Pink and mint floral cake", "Tall mint-patterned cake decorated with pink and mint flowers"],
+    [6, "Blue floral cake", "Blue celebration cake with small colourful flowers and trailing details"],
+    [7, "Pink flower garden cake", "Pink cake with colourful flowers around the top and base"],
+    [8, "Yellow and lilac floral cake", "Pale yellow cake decorated with lilac and pink flowers"]
+  ]
+}
