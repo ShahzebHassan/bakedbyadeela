@@ -286,3 +286,6 @@ p,dd{text-wrap:pretty}
  .bouquet-feature-actions{align-items:flex-start;flex-direction:column;gap:12px}
  .bouquet-feature+.bouquet-catalog{margin-top:40px}
 }
+
+/* Gentle display-only lift: original bouquet photography stays untouched. */
+.bouquet-feature .original-bouquet-photo img{filter:brightness(1.08)}
