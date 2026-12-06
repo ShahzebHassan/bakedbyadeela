@@ -137,5 +137,17 @@
     "width": 1200,
     "height": 1600,
     "extension": "png"
+  },
+  "standard-main-ivory": {
+    "file": "standard-main-ivory",
+    "width": 1086,
+    "height": 1448,
+    "extension": "png"
+  },
+  "premium-main-ivory": {
+    "file": "premium-main-ivory",
+    "width": 1086,
+    "height": 1448,
+    "extension": "png"
   }
 }
