@@ -49,8 +49,9 @@ def intro(title,desc): return f'<div class="wrap page-intro"><h1>{title}</h1><p>
 def enquiry(category='',design=''):
     return 'enquiry.html?collection='+quote(category)+'&design='+quote(design)
 
-def gallery(items):
-    return '<div class="product-gallery">'+''.join(f'<a class="product" href="{enquiry(cat,title)}">{photo(im,alt)}<span class="product-caption"><span>{title}</span><span class="product-action">Enquire {arrow}</span></span></a>' for im,title,cat,alt in items)+'</div>'
+def gallery(items, starting_price=None):
+    price_html = f'<span class="product-details"><span>From £{starting_price}</span></span>' if starting_price is not None else ''
+    return '<div class="product-gallery">'+''.join(f'<a class="product" href="{enquiry(cat,title)}">{photo(im,alt)}<span class="product-caption"><span>{title}</span><span class="product-action">Enquire {arrow}</span></span>{price_html}</a>' for im,title,cat,alt in items)+'</div>'
 
 def priced_gallery(tier):
     category=tier.title()+' bouquets'
@@ -149,22 +150,22 @@ BOUQUET_GROUPS=[
   'Each bouquet is wrapped like a real flower bouquet and tied with a large organza bow. Presented in a tall clear box with matching ribbon, it is beautifully packaged for gifting and safe travel.',
   'A gift to make your loved ones instantly fall in love with the flowers — they may even think they are real.',
   'Colours can be customised according to your preference.']),
- ('luxury-bouquets','Luxury bouquets','Our Luxury cupcake bouquets are available in two designs: pink roses and burgundy peonies.',[
+ ('luxury-bouquets','Luxury bouquets','Our Luxury cupcake bouquets are available in two designs: Pink Rose Luxe and Berry Peony Luxe, both from £95.',[
   'Each bouquet has sophisticated, elegantly hand-piped flowers, just like real flowers, adorned with foliage and bluebells.',
   'Each bouquet is wrapped in soft pink wrapping paper. To make it even more luxurious and royal, we add mesh with pearls and an organza pearl ribbon to tie the bouquet.',
   'Tall and royal. A sophisticated gift to spoil your loved ones.'])
 ]
 
 def bouquet_sections():
-    labels=[('standard-bouquets','Standard','From £60'),('premium-bouquets','Premium','From £80'),('luxury-bouquets','Luxury','Price on enquiry')]
+    labels=[('standard-bouquets','Standard','From £60'),('premium-bouquets','Premium','From £80'),('luxury-bouquets','Luxury','From £95')]
     jump='<nav class="bouquet-nav" aria-label="Choose a bouquet collection"><div class="wrap">'+''.join('<a href="#'+slug+'"><span>'+title+'</span><small>'+price+'</small></a>' for slug,title,price in labels)+'</div></nav>'
     sections=[]
     featured={'standard':('standard-main-original','Standard cupcake bouquet in neutral wrapping with a pink bow'),'premium':('premium-main-original','Premium cupcake bouquet with intricate pink, blue and white flowers'),'luxury':('luxury-burgundy-peonies','Burgundy Luxury cupcake bouquet with pearl-edged ribbon')}
     for slug,title,availability,paragraphs in BOUQUET_GROUPS:
         tier=slug.split('-')[0]
         if tier=='luxury':
-            designs=gallery([('luxury-pink-roses','Pink roses','Luxury bouquets','Pink roses and purple flowers in a pale wrapped Luxury cupcake bouquet'),('luxury-burgundy-peonies','Burgundy peonies','Luxury bouquets','Burgundy peonies and roses in a burgundy-wrapped Luxury cupcake bouquet')])
-            note='<p class="collection-pricing">Price confirmed on enquiry.</p>'
+            designs=gallery([('luxury-pink-roses','Pink Rose Luxe','Luxury bouquets','Pink roses and purple flowers in a pale wrapped Luxury cupcake bouquet'),('luxury-burgundy-peonies','Berry Peony Luxe','Luxury bouquets','Burgundy peonies and roses in a burgundy-wrapped Luxury cupcake bouquet')], starting_price=95)
+            note='<p class="collection-pricing">Both Luxury designs start from £95.</p>'
         else:
             designs=priced_gallery(tier)
             note='<p class="collection-pricing">Starting prices are shown for each design.</p>'
