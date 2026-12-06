@@ -162,7 +162,7 @@ def bouquet_sections():
     labels=[('standard-bouquets','Standard','From £60'),('premium-bouquets','Premium','From £80'),('luxury-bouquets','Luxury','From £95')]
     jump='<nav class="bouquet-nav" aria-label="Choose a bouquet collection"><div class="wrap">'+''.join('<a href="#'+slug+'"><span>'+title+'</span><small>'+price+'</small></a>' for slug,title,price in labels)+'</div></nav>'
     sections=[]
-    featured={'standard':('standard-main-ivory','Standard cupcake bouquet in neutral wrapping with a pink bow'),'premium':('premium-main-ivory','Premium cupcake bouquet with intricate pink, blue and white flowers'),'luxury':('luxury-burgundy-peonies','Burgundy Luxury cupcake bouquet with pearl-edged ribbon')}
+    featured={'standard':('standard-main-ivory','Standard cupcake bouquet in neutral wrapping with a pink bow'),'premium':('premium-main-ivory','Premium cupcake bouquet with intricate pink, blue and white flowers'),'luxury':('luxury-main-ivory','Two Luxury cupcake bouquets with pink roses, berry flowers and pearl-edged bows')}
     for slug,title,availability,paragraphs in BOUQUET_GROUPS:
         tier=slug.split('-')[0]
         if tier=='luxury':
