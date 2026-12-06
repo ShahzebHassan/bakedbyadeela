@@ -113,5 +113,17 @@
     "width": 1086,
     "height": 1448,
     "file": "peach-peony-hero"
+  },
+  "celebration-design-6": {
+    "file": "celebration-blue-ivory",
+    "width": 1086,
+    "height": 1448,
+    "extension": "png"
+  },
+  "celebration-design-8": {
+    "file": "celebration-yellow-ivory",
+    "width": 1121,
+    "height": 1403,
+    "extension": "png"
   }
 }

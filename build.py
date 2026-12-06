@@ -36,10 +36,12 @@ def photo(name,alt,cls='',eager=False):
     sizes.update({'luxury-pink-roses':(1630,2048),'luxury-burgundy-peonies':(1704,2048)})
     sizes.update(json.loads((ROOT / 'catalog-photo-sizes.json').read_text(encoding='utf-8')))
     width,height=sizes.get(name,(1536,2048))
+    extension = "jpg"
     if name in PHOTO_EDITS:
         edit = PHOTO_EDITS[name]
+        extension = edit.get('extension', 'jpg')
         name, width, height = edit['file'], edit['width'], edit['height']
-    return f'<figure class="{cls}"><img src="assets/{name}.jpg" alt="{escape(alt)}" width="{width}" height="{height}" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async"></figure>'
+    return f'<figure class="{cls}"><img src="assets/{name}.{extension}" alt="{escape(alt)}" width="{width}" height="{height}" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async"></figure>'
 
 def brand(header=False):
     return '<a class="brand floral-brand" href="index.html" aria-label="Baked By Adeela home"><img src="assets/adeela-floral-logo.png" alt="Baked By Adeela" width="1752" height="897"></a>'
