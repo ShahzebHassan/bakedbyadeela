@@ -57,7 +57,7 @@ def priced_gallery(tier):
     cards=[]
     for number,title,count,price in CATALOG[tier]:
         label=(str(count)+' blooms' if count else '')
-        cards.append('<a class="product" href="'+enquiry(category,title)+'">'+photo(tier+'-design-'+str(number),title+' floral cupcake bouquet')+'<span class="product-caption"><span>'+escape(title)+'</span><span class="product-action">Enquire '+arrow+'</span></span><span class="product-details">'+('<span>'+label+'</span>' if label else '')+'<span>From £'+str(price)+'</span></span></a>')
+        cards.append('<a class="product" href="'+enquiry(category,title)+'">'+photo(tier+'-design-'+str(number),title+' floral cupcake bouquet')+'<span class="product-caption"><span>'+escape(title)+'</span><span class="product-action">Enquire '+arrow+'</span></span><span class="product-details">'+('<span>'+label+'</span>' if label else '')+('<span>From £'+str(price)+'</span>' if price is not None else '<span>Price on enquiry</span>')+'</span></a>')
     return '<div class="product-gallery priced-gallery">'+''.join(cards)+'</div>'
 
 def instagram():

@@ -11,6 +11,7 @@
     [4, "Summer Garden", 19, 170]
   ],
   "premium": [
+    [6, "Timeless Red", null, null],
     [10, "Sweet Dream", 7, 80],
     [1, "Floral Fantasy", 12, 140],
     [3, "Love Hearts", 12, 120],
