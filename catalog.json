@@ -11,19 +11,19 @@
     [4, "Summer Garden", 19, 170]
   ],
   "premium": [
-    [6, "Timeless Red", null, null],
-    [10, "Sweet Dream", 7, 80],
-    [1, "Floral Fantasy", 12, 140],
+    [10, "Sweet Dreams", 7, 80],
     [3, "Love Hearts", 12, 120],
-    [4, "Sunflower Garden", 12, 130],
-    [5, "Fresh Meadow", 12, 135],
     [7, "Citrus Bliss", 12, 125],
+    [4, "Sunflower Garden", 12, 130],
+    [11, "Sweet Lilies", 12, 130],
+    [5, "Fresh Meadow", 12, 135],
     [8, "Peony Paradise", 12, 135],
     [9, "Country Spring Bloom", 12, 135],
-    [11, "Sweet Lilies", 12, 130],
-    [2, "Bluebells and Pearls", 19, 210],
+    [1, "Floral Fantasy", 12, 140],
     [12, "Blue Jewel", 19, 200],
-    [13, "Exotic Bloom Luxe", 19, 220]
+    [2, "Bluebells and Pearls", 19, 210],
+    [13, "Exotic Bloom Luxe", 19, 220],
+    [6, "Timeless Red", null, null]
   ],
   "celebration": [
     [1, "Floral book cake", "Open-book celebration cake decorated with pink buttercream flowers"],
