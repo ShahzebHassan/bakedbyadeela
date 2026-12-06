@@ -124,7 +124,7 @@ def collection_sections(groups):
     jump='<nav class="collection-jump wrap" aria-label="Browse collection sections">'+''.join(f'<a href="#{slug}">{title}{arrow}</a>' for slug,title,copy,items in groups)+'</nav>'
     sections=[]
     for slug,title,copy,items in groups:
-        sections.append(f'<section class="collection-section section" id="{slug}" aria-labelledby="{slug}-title"><div class="wrap"><div class="section-heading"><div><h2 id="{slug}-title">{title}</h2><p>{copy}</p></div>{link(enquiry("Wedding cake" if title=="Wedding cakes" else title),"Enquire about "+title.lower())}</div>'+gallery(items)+'</div></section>')
+        sections.append(f'<section class="collection-section section{' blush' if slug == 'dome-bouquets' else ''}" id="{slug}" aria-labelledby="{slug}-title"><div class="wrap"><div class="section-heading"><div><h2 id="{slug}-title">{title}</h2><p>{copy}</p></div>{link(enquiry("Wedding cake" if title=="Wedding cakes" else title),"Enquire about "+title.lower())}</div>'+gallery(items)+'</div></section>')
     return jump+''.join(sections)
 
 WEDDING_GROUPS=[
