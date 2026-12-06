@@ -261,10 +261,10 @@ p,dd{text-wrap:pretty}
 }
 @media(max-width:359px){.bouquets-page .priced-gallery{grid-template-columns:1fr}}
 
-/* Match each desktop column to its photograph; keep spare space outside the group. */
+/* Fill the screen with proportional columns so complete photos share one height. */
 @media(min-width:701px){
- .home-page .hero-portraits{--hero-height:min(calc(100vw / 2.625),561.52381px);display:flex;justify-content:center;gap:6px;height:var(--hero-height)}
- .home-page .hero-slot{flex:0 0 auto;width:calc(var(--hero-height) * var(--photo-ratio,.75));height:100%}
+ .home-page .hero-portraits{display:flex;max-width:none;width:100%;gap:6px;height:auto;align-items:flex-start}
+ .home-page .hero-slot{flex:var(--photo-ratio,.75) 1 0%;width:auto;height:auto;aspect-ratio:var(--photo-ratio,.75)}
  .home-page .hero-slot::before{display:none}
 }
 
