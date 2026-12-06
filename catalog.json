@@ -1,9 +1,9 @@
 {
   "standard": [
+    [7, "Dusky", 7, 60],
     [1, "Cool Breeze", 7, 65],
     [2, "Spring Morning", 7, 65],
     [6, "Sunshine", 7, 65],
-    [7, "Dusky", 7, 60],
     [8, "Summer Glow", 7, 65],
     [9, "Serene", 7, 65],
     [5, "Sweet Success", null, 65],
