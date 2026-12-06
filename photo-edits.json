@@ -155,5 +155,11 @@
     "width": 1086,
     "height": 1448,
     "extension": "png"
+  },
+  "cake-slice": {
+    "file": "cake-slice",
+    "width": 720,
+    "height": 960,
+    "extension": "png"
   }
 }
