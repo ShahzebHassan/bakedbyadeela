@@ -289,3 +289,7 @@ p,dd{text-wrap:pretty}
 
 /* Gentle display-only lift: original bouquet photography stays untouched. */
 .bouquet-feature .original-bouquet-photo img{filter:brightness(1.08)}
+
+/* Consistent celebration catalogue photographs and aligned captions. */
+.celebration-gallery .product figure{position:relative;width:100%;aspect-ratio:3/4}
+.celebration-gallery .product figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:none}
