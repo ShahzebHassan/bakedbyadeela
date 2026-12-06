@@ -11,6 +11,7 @@
     [4, "Summer Garden", 19, 170]
   ],
   "premium": [
+    [6, "Timeless Red", null, 80],
     [10, "Sweet Dreams", 7, 80],
     [3, "Love Hearts", 12, 120],
     [7, "Citrus Bliss", 12, 125],
@@ -22,8 +23,7 @@
     [1, "Floral Fantasy", 12, 140],
     [12, "Blue Jewel", 19, 200],
     [2, "Bluebells and Pearls", 19, 220],
-    [13, "Exotic Bloom Luxe", 19, 220],
-    [6, "Timeless Red", null, null]
+    [13, "Exotic Bloom Luxe", 19, 220]
   ],
   "celebration": [
     [1, "Floral book cake", "Open-book celebration cake decorated with pink buttercream flowers"],
