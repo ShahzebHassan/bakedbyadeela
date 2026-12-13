@@ -87,16 +87,27 @@ def page(filename,title,desc,body,noindex=False):
 <main id="main">{body}</main><footer class="footer"><div class="wrap"><div class="footer-grid"><div>{brand()}<p>Floral cupcake bouquets.<br>Wedding &amp; celebration cakes.<br>Birmingham &amp; the Midlands.</p><a class="text-link" href="{IG}" target="_blank" rel="noopener noreferrer">Instagram {arrow}</a></div><div><h2 class="footer-title">The collections</h2><div class="footer-links"><a href="bouquets.html">Floral cupcake bouquets</a><a href="celebration-cakes.html">Celebration cakes</a><a href="weddings.html">Wedding cakes &amp; bouquets</a><a href="flavours.html">Flavour menu</a></div></div><div><h2 class="footer-title">A little more</h2><div class="footer-links"><a href="about.html">Meet Adeela</a><a href="how-it-works.html">How it works</a><a href="blog.html">The journal</a><a href="contact.html">Contact</a><a href="enquiry.html">Make an enquiry</a><a href="privacy.html">Privacy</a></div></div></div><div class="footer-bottom"><span>© 2026 Baked By Adeela</span><span>Flowers in buttercream. Made for your moment.</span></div></div></footer></body></html>'''
     (DIST/filename).write_text(html,encoding='utf-8')
 
+WEDDING_STYLES = 'Our Wedding Cupcake Bouquets are available in two stunning signature styles: the elegant Dome Bouquet and the Grand Large Wedding Bouquet.'
+DOME_DESCRIPTION = 'Our exquisite Dome Bouquet features 50 cupcakes, beautifully adorned with intricate hand-piped buttercream flowers. This romantic style is ideal for intimate weddings and smaller, heartfelt celebrations.'
+LARGE_DESCRIPTION = 'Our spectacular Large Wedding Bouquet ranges from 80 up to 200 cupcake blooms, fully customisable with bespoke colour palettes and unique flower designs perfectly curated to harmonise seamlessly with your wedding theme.'
+WEDDING_AREA = 'We are delighted to offer our luxury cupcake bouquet services across Birmingham and the surrounding areas.'
+CELEBRATION_TITLE = 'Our Luxury Celebration Cakes'
+CELEBRATION_INTRO = 'Beautifully timeless celebration cakes adorned with meticulously hand‑piped buttercream floral blooms. We create short, elegant tall, multi‑tiered and uniquely shaped cakes, artfully decorated with lifelike flowers and lush foliage.'
+CELEBRATION_DETAIL = 'Every single cake is completely bespoke — no two creations are ever the same. Exquisitely delicate petals and intricate, thoughtful designs showcase our exceptional edible artistry, crafted to make your most cherished occasions truly unforgettable.'
+
 collections=[
- ('collection-peach-bouquet','bouquets.html','Cupcake bouquets','Our cupcake bouquet collection features three distinct styles—Standard, Premium, and Luxury—each showcasing its own bespoke floral arrangement, intricate detailing, and curated colour palette. With a variety of sizes available in every style, you can easily tailor the design and scale of your bouquet to perfectly suit your personal taste and the occasion.'),
- ('collection-wedding-original','weddings.html','Wedding cakes & bouquets','Explore floral wedding cakes, rounded dome bouquets and large cupcake displays. Share your venue and colours to begin planning a design for your wedding.'),
- ('collection-floral-cake','celebration-cakes.html','Celebration cakes','Floral celebration cakes for birthdays and meaningful milestones. Choose a garden-inspired design, then discuss the flowers, flavours and finishing details with Adeela.')
+ ('collection-peach-bouquet','bouquets.html','Cupcake bouquets',('Our cupcake bouquet collection features three distinct styles—Standard, Premium, and Luxury—each showcasing its own bespoke floral arrangement, intricate detailing, and curated colour palette. With a variety of sizes available in every style, you can easily tailor the design and scale of your bouquet to perfectly suit your personal taste and the occasion.',
+  'Surprise your loved ones with a gift that looks as stunning as it tastes. Every bouquet is custom-designed to match your personal style and occasion.')),
+ ('collection-wedding-original','weddings.html','Wedding cakes & bouquets',
+  (WEDDING_STYLES, DOME_DESCRIPTION, LARGE_DESCRIPTION, WEDDING_AREA)),
+ ('collection-floral-cake','celebration-cakes.html',CELEBRATION_TITLE,
+  (CELEBRATION_INTRO, CELEBRATION_DETAIL))
 ]
 cards=''
-for im,url,title,copy in collections:
-    extra='<p>Surprise your loved ones with a gift that looks as stunning as it tastes. Every bouquet is custom-designed to match your personal style and occasion.</p>' if url=='bouquets.html' else ''
+for im,url,title,paragraphs in collections:
+    description=''.join(f'<p>{escape(paragraph)}</p>' for paragraph in paragraphs)
     label='Choose your style' if url=='bouquets.html' else 'Explore the collection'
-    cards+=f'<article class="collection"><a href="{url}">{photo(im,title)}<h3>{title}</h3></a><p>{copy}</p>{extra}{link(url,label)}</article>'
+    cards+=f'<article class="collection"><a href="{url}">{photo(im,title)}<h3>{title}</h3></a>{description}{link(url,label)}</article>'
 
 steps='<div class="journey"><article><h3>Share your occasion</h3><p>A birthday, a wedding, or a just-because gift. Tell me the date, your ideas, and who we’re celebrating.</p></article><article><h3>Make it your own</h3><p>We’ll discuss colours, flavours and all the little details, then confirm a design and quote together.</p></article><article><h3>Celebrate beautifully</h3><p>Once the details and arrangements are agreed, all that’s left is to look forward to your celebration.</p></article></div>'
 hero_sets = [[('homepage-original-1', 'Pink wrapped floral cupcake bouquet'), ('homepage-original-2', 'Red and ivory wedding cake and cupcake display'), ('homepage-original-3', 'Lilac fairy cake with buttercream flowers')], [('homepage-burgundy-cupcakes', 'Burgundy buttercream flower cupcakes with pink ribbon'), ('homepage-original-7', 'Basket cake with pastel buttercream flowers'), ('homepage-original-6', 'Blue and pink floral cupcake bouquet')], [('homepage-pink-floral-cake', 'Close-up of a blush pink tiered cake with hand-piped ivory and pink flowers'), ('homepage-original-8', 'Floral book celebration cake'), ('homepage-domes-portrait', 'Pink and ivory wedding dome bouquets')]]
@@ -131,7 +142,7 @@ def collection_sections(groups, show_jump=True):
     return (jump if show_jump else '')+''.join(sections)
 
 WEDDING_GROUPS=[
- ('dome-bouquets','Dome bouquets','Our exquisite Dome Bouquet features 50 cupcakes, beautifully adorned with intricate hand-piped buttercream flowers. This romantic style is ideal for intimate weddings and smaller, heartfelt celebrations.',[
+ ('dome-bouquets','Dome bouquets',DOME_DESCRIPTION,[
   ('dome-blush','Blush & ivory dome','Dome bouquets','Pink roses and ivory buttercream flowers in a dome bouquet'),
   ('dome-spring','Spring garden dome','Dome bouquets','Yellow, blue, pink and lilac buttercream flowers in a rounded bouquet'),
   ('dome-champagne','Champagne rose dome','Dome bouquets','Soft pink roses and champagne chrysanthemums in a dome bouquet'),
@@ -140,7 +151,7 @@ WEDDING_GROUPS=[
  ('wedding-cakes','Wedding cakes','Floral details and tiered designs to complement your wedding colours and the setting of your day.',[
   ('wedding-red-floral','Red floral wedding cake','Wedding cake','Two-tier ivory wedding cake with red flowers and gold R and A initials'),
   ('trailing-rose-wedding','Trailing rose wedding cake','Wedding cake','Four-tier white wedding cake with trailing red roses')]),
- ('large-wedding-bouquets','Large wedding bouquets','Our spectacular Large Wedding Bouquet ranges from 80 up to 200 cupcake blooms, fully customisable with bespoke colour palettes and unique flower designs perfectly curated to harmonise seamlessly with your wedding theme.',[
+ ('large-wedding-bouquets','Large wedding bouquets',LARGE_DESCRIPTION,[
   ('large-blush','Blush garden bouquet','Large wedding bouquets','Large blush and ivory cupcake bouquet viewed from above'),
   ('large-peach','Peach & ivory bouquet','Large wedding bouquets','Large peach rose and ivory chrysanthemum cupcake bouquet'),
   ('large-berry','Rose & berry bouquet','Large wedding bouquets','Large pink and berry floral cupcake bouquet in white wrapping')])
@@ -187,12 +198,12 @@ for filename,title,heading,im,desc,category,copy,sub,subcopy in details:
         continue
     hero_description = desc
     if im == 'cake':
-        heading = 'Our Luxury Celebration Cakes'
-        hero_description = 'Beautifully timeless celebration cakes adorned with meticulously hand‑piped buttercream floral blooms. We create short, elegant tall, multi‑tiered and uniquely shaped cakes, artfully decorated with lifelike flowers and lush foliage.'
-        copy = 'Every single cake is completely bespoke — no two creations are ever the same. Exquisitely delicate petals and intricate, thoughtful designs showcase our exceptional edible artistry, crafted to make your most cherished occasions truly unforgettable.'
+        heading = CELEBRATION_TITLE
+        hero_description = CELEBRATION_INTRO
+        copy = CELEBRATION_DETAIL
     elif im == 'wedding':
-        hero_description = 'Our Wedding Cupcake Bouquets are available in two stunning signature styles: the elegant Dome Bouquet and the Grand Large Wedding Bouquet.'
-        copy = 'We are delighted to offer our luxury cupcake bouquet services across Birmingham and the surrounding areas.'
+        hero_description = WEDDING_STYLES
+        copy = WEDDING_AREA
     href=enquiry(category)
     items = {'bouquet':[('bouquet','Lilac garden bouquet',category,'Lilac and pink floral cupcake bouquet'),('blush-bouquet','Blush & berry bouquet',category,'Pink and plum hand-piped buttercream flowers'),('jewel-bouquet','Jewel-toned bouquet',category,'Fuchsia roses, orange chrysanthemums and white buttercream lilies'),('blush-duo','Blush & plum bouquets',category,'Two wrapped cupcake bouquets with pink roses and deep plum chrysanthemums')], 'cake':[('cake','Fairy garden cake',category,'Lilac fairy garden birthday cake with buttercream roses'),('flower-basket-cake','Buttercream flower basket',category,'Basketweave celebration cake with pink and lilac buttercream flowers')], 'wedding':[('wedding','Floral wedding cake','Wedding cake','Two-tier wedding cake with red floral decoration'),('wedding-bouquet','Wedding cupcake centrepiece',category,'Adeela arranging a large wedding cupcake bouquet'),('trailing-rose-wedding','Trailing rose wedding cake','Wedding cake','Four-tier white wedding cake with trailing red roses and green stems')] }[im]
     product_section='<section class="section"><div class="wrap"><div class="section-heading"><h2>A little <em>inspiration.</em></h2><p>Choose a design to begin your enquiry. Colours, size and flowers can be discussed together.</p></div>'+gallery(items)+'</div></section>'
