@@ -296,7 +296,7 @@ p,dd{text-wrap:pretty}
 
 /* Wedding flavour page: full-width photographic opening and centred menu. */
 .flavour-hero{background:var(--pink)}
-.flavour-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.flavour-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;max-width:1600px;margin-inline:auto;padding-inline:4%}
 .flavour-hero-copy{padding:64px clamp(30px,5vw,90px);text-align:center;align-self:center}
 .flavour-hero-copy h1{font-size:clamp(46px,4.8vw,72px);line-height:1.05;margin:0 auto 32px;max-width:520px}
 .flavour-hero-copy h1 em{display:block}
@@ -316,7 +316,7 @@ p,dd{text-wrap:pretty}
 .flavour-closing .flavour-dietary{font-size:12px;margin:25px auto 0;max-width:540px}
 @media(min-width:701px) and (max-width:1000px){.flavour-hero-copy{padding:40px 28px}.flavour-hero-copy p{font-size:14px}.flavour-menu-grid{gap:50px 40px}}
 @media(max-width:700px){
-.flavour-hero-grid{grid-template-columns:1fr}
+.flavour-hero-grid{grid-template-columns:1fr;padding-inline:20px}
 .flavour-hero-copy{padding:40px 25px}
 .flavour-hero-copy h1{font-size:52px;margin-bottom:26px}
 .flavour-hero-copy p{font-size:14px;line-height:1.8}
