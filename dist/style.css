@@ -65,6 +65,8 @@
 .collection-section .section-heading p{max-width:610px}
 .collection-section .section-heading>.text-link{flex-shrink:0}
 .collection-section .product figure{aspect-ratio:3/4}
+#large-wedding-bouquets .product figure{position:relative;width:100%;aspect-ratio:3/4}
+#large-wedding-bouquets .product figure img{position:absolute;inset:0;object-fit:cover;background:#e8dbcf}
 @media(min-width:701px){
  .collection-section .product-gallery:has(>.product:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}
  .collection-section .product-gallery:has(>.product:nth-child(5):last-child)>.product{grid-column:span 2}

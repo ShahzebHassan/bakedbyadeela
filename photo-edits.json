@@ -156,6 +156,11 @@
     "height": 1448,
     "extension": "png"
   },
+  "large-berry": {
+    "file": "large-berry-overhead",
+    "width": 1086,
+    "height": 1448
+  },
   "cake-slice": {
     "file": "cake-slice",
     "width": 720,
