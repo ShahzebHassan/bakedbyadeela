@@ -294,40 +294,38 @@ p,dd{text-wrap:pretty}
 .celebration-gallery .product figure{position:relative;width:100%;aspect-ratio:3/4}
 .celebration-gallery .product figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:none}
 
-/* Wedding flavour menu: editorial introduction and three open menu families. */
-.flavour-hero{background:var(--pink);padding:48px 0 64px}
-.flavour-hero-grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:8%}
-.flavour-hero-copy h1{font-size:clamp(48px,5.4vw,76px);margin-bottom:28px}
-.flavour-hero-copy p{max-width:46ch;font-size:15px;line-height:1.85}
-.flavour-hero-copy .text-link{margin-top:14px}
-.flavour-hero figure{width:100%;max-width:400px;justify-self:end}
-.flavour-hero img{height:auto;width:100%}
-.flavour-navigation{display:flex;justify-content:center;gap:0;border-bottom:1px solid var(--line);background:var(--paper)}
-.flavour-navigation a{padding:24px 48px;font:24px/1.2 var(--serif);text-align:center}
-.flavour-navigation a:hover{background:var(--pink)}
-.flavour-family{padding:68px 0 76px;scroll-margin-top:20px}
-.flavour-family h2{font-size:clamp(39px,4vw,54px);margin-bottom:38px}
-.flavour-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.flavour-menu-item{border-top:1px solid var(--rose);padding-top:22px}
-.flavour-menu-item h3{font-size:30px;line-height:1.15;min-height:2.3em;margin-bottom:15px}
-.flavour-menu-item p{font-size:14px;line-height:1.85;max-width:38ch}
-.flavour-closing{padding:70px 0;text-align:center;background:var(--paper)}
-.flavour-closing h2{font-size:48px}
-.flavour-closing p{max-width:650px;margin:0 auto 28px}
+/* Wedding flavour page: full-width photographic opening and centred menu. */
+.flavour-hero{background:var(--pink)}
+.flavour-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.flavour-hero-copy{padding:64px clamp(30px,5vw,90px);text-align:center;align-self:center}
+.flavour-hero-copy h1{font-size:clamp(46px,4.8vw,72px);line-height:1.05;margin:0 auto 32px;max-width:520px}
+.flavour-hero-copy h1 em{display:block}
+.flavour-hero-copy p{font-size:15px;line-height:1.85;max-width:49ch;margin:0 auto 22px}
+.flavour-hero-copy .text-link{margin-top:12px}
+.flavour-hero figure{position:relative;min-height:640px;max-height:850px}
+.flavour-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 63%}
+.flavour-family{padding:80px 0 90px;scroll-margin-top:25px;background:var(--paper)}
+.flavour-family h2{text-align:center;font-size:42px;margin-bottom:66px}
+.flavour-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:62px 90px;max-width:1100px;margin:auto}
+.flavour-menu-item{text-align:center;padding:0 10px}
+.flavour-menu-item h3{font-family:var(--serif);font-style:italic;font-size:clamp(36px,3.5vw,48px);line-height:1.15;margin:0 auto 22px;max-width:450px;color:var(--rose)}
+.flavour-menu-item p{font-family:var(--serif);font-size:24px;line-height:1.55;max-width:38ch;margin:auto}
+.flavour-menu-item:last-child:nth-child(odd){grid-column:1/-1;max-width:510px;justify-self:center}
+.flavour-closing{padding:65px 0;text-align:center;background:var(--sage)}
+.flavour-closing h2{font-size:48px;margin-bottom:30px}
 .flavour-closing .flavour-dietary{font-size:12px;margin:25px auto 0;max-width:540px}
+@media(min-width:701px) and (max-width:1000px){.flavour-hero-copy{padding:40px 28px}.flavour-hero-copy p{font-size:14px}.flavour-menu-grid{gap:50px 40px}}
 @media(max-width:700px){
-.flavour-hero{padding:30px 0 38px}
-.flavour-hero-grid{grid-template-columns:1fr;gap:30px}
-.flavour-hero-copy h1{font-size:54px;margin-bottom:22px}
-.flavour-hero-copy p{font-size:14px}
-.flavour-hero figure{max-width:300px;justify-self:center}
-.flavour-navigation a{padding:20px 14px;flex:1;font-size:21px}
-.flavour-family{padding:42px 0 45px}
-.flavour-family h2{margin-bottom:26px}
-.flavour-menu-grid{grid-template-columns:1fr;gap:25px}
-.flavour-menu-item{padding-top:20px}
-.flavour-menu-item h3{min-height:0;font-size:29px;margin-bottom:12px}
-.flavour-menu-item p{max-width:none}
+.flavour-hero-grid{grid-template-columns:1fr}
+.flavour-hero-copy{padding:40px 25px}
+.flavour-hero-copy h1{font-size:52px;margin-bottom:26px}
+.flavour-hero-copy p{font-size:14px;line-height:1.8}
+.flavour-hero figure{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:3/4}
+.flavour-hero img{object-fit:contain}
+.flavour-family{padding:48px 0 58px}.flavour-family h2{font-size:36px;margin-bottom:44px}
+.flavour-menu-grid{grid-template-columns:1fr;gap:42px}
+.flavour-menu-item{padding:0}.flavour-menu-item h3{font-size:38px;margin-bottom:16px}
+.flavour-menu-item p{font-size:22px;line-height:1.5}
 .flavour-closing{padding:46px 0}.flavour-closing h2{font-size:40px}
 }
 
