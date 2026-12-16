@@ -99,7 +99,7 @@ collections=[
  ('collection-peach-bouquet','bouquets.html','Cupcake bouquets',('Our cupcake bouquet collection features three distinct styles—Standard, Premium, and Luxury—each showcasing its own bespoke floral arrangement, intricate detailing, and curated colour palette. With a variety of sizes available in every style, you can easily tailor the design and scale of your bouquet to perfectly suit your personal taste and the occasion.',
   'Surprise your loved ones with a gift that looks as stunning as it tastes. Every bouquet is custom-designed to match your personal style and occasion.')),
  ('collection-wedding-original','weddings.html','Wedding cakes & bouquets',
-  (WEDDING_STYLES, DOME_DESCRIPTION, LARGE_DESCRIPTION, WEDDING_AREA)),
+  ('Our Wedding Cupcake Bouquets are available in two stunning signature styles.', DOME_DESCRIPTION, LARGE_DESCRIPTION)),
  ('collection-floral-cake','celebration-cakes.html',CELEBRATION_TITLE,
   (CELEBRATION_INTRO, CELEBRATION_DETAIL))
 ]
