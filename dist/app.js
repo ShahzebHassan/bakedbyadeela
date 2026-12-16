@@ -20,12 +20,18 @@ if(form){
   if([...form.elements.collection.options].some(o=>o.value===category))form.elements.collection.value=category;
   form.elements.design.value=(params.get('design')||'').slice(0,150);
   form.addEventListener('submit',async e=>{
-    e.preventDefault();if(!form.reportValidity())return;
+    e.preventDefault();if(form.hasAttribute('aria-busy')||!form.reportValidity())return;
     const button=form.querySelector('[type=submit]');const status=document.querySelector('#form-status');
     button.disabled=true;form.setAttribute('aria-busy','true');status.dataset.error='false';status.textContent='Sending your enquiry…';
     try{
-      const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
-      if(!response.ok)throw new Error('Submission failed');
+      const data=new FormData(form);
+      data.delete('redirect'); // Only native form submissions need the hosted redirect.
+      const controller=new AbortController();
+      const timeout=setTimeout(()=>controller.abort(),20000);
+      try{
+        const response=await fetch(form.action,{method:'POST',headers:{Accept:'application/json'},body:data,signal:controller.signal});
+        if(!response.ok||(await response.json()).success!==true)throw new Error('Submission failed');
+      }finally{clearTimeout(timeout)}
       location.assign('/thank-you.html');
     }catch{
       status.dataset.error='true';status.textContent='Your enquiry could not be sent. Your details are still here. Please try again, or contact @bakedbyadeela on Instagram.';

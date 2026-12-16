@@ -8,7 +8,7 @@ A responsive floral cake studio website for Birmingham and the Midlands.
 - Website brand is typographic Baked By Adeela; the circular logo is reserved for social media.
 - Home, about, customer journey, flavours, cupcake bouquets, celebration cakes, weddings, contact and journal.
 - One enquiry form on enquiry.html, reached from buttons and product links. It is not embedded in other pages. Product links prefill category and design.
-- Netlify Forms submissions (explicitly chosen by user).
+- Enquiry emails through Web3Forms.
 - Local search content for Birmingham / Midlands; sitemap, canonical metadata and structured data.
 - Instagram gallery requested. No widget or credentials supplied. The Netlify function is ready for authorised account access; until then, supplied portfolio photographs link to Instagram.
 

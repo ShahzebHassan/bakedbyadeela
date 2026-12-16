@@ -146,7 +146,7 @@ Ivory caption strips sit near the lower edge of each image with small diagonal a
 - Don't add raised app-style shells around portfolio items.
 - Don't describe the static Instagram portfolio as a connected live feed.
 
-Implementation handoff: reviewer disposition **ship**. Desktop/mobile evidence is in `../review-redesign/`. Netlify Forms activation, a verified submission and notification setup remain operational steps in README; authorised Instagram activation is optional and pending.
+Implementation handoff: reviewer disposition **ship**. Desktop/mobile evidence is in `../review-redesign/`. Web3Forms delivery verification is covered in README and authorised Instagram activation is optional and pending.
 
 ### Header wordmark refinement
 The header uses an inline SVG typographic wordmark: larger italic B and A initials, fine Cormorant Garamond capitals, smaller italic by, two fine flourishes and a small five-petal flower. It retains an accessible text label and remains single-line. Ink is the rose token. Desktop width is 350px, 300px at 1181Ã¢â‚¬â€œ1300px, and clamp(190px,60vw,280px) on phones. The footer retains the established stacked signature. The vector lettering inherits the locally hosted font and scales cleanly.

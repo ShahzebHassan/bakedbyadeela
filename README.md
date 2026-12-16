@@ -18,21 +18,18 @@ Run:
 python build.py
 python -m http.server 4174 --directory dist
 ```
-Open http://localhost:4174. Local Python preview cannot accept form submissions or run Netlify functions.
+Open http://localhost:4174. Local preview sends real enquiries to Web3Forms unless you intercept the requests. It cannot run Netlify functions.
 
 ## Netlify deployment
 Link this GitHub repository to the existing Netlify project, production branch `main`.
 `netlify.toml` sets build command `python build.py`, publish directory `dist`, functions directory `netlify/functions`.
 Changes to build.py regenerate automatically on a Git-connected Netlify deploy. CSS/JS edits are preserved by the generator.
 
-### Activate enquiries — required before receiving customers
-1. In Netlify, open Forms and enable form detection.
-2. Deploy the new version (or redeploy after enabling detection).
-3. Confirm `cake-enquiry` appears under Forms.
-4. Send a test enquiry and verify it in Netlify's submissions dashboard.
-5. Configure email notifications in Netlify for the actual business email address.
+### Enquiry emails
 
-Only enquiry.html contains the form. Product URLs prefill the collection and design. Successful submissions redirect to thank-you.html. Failed submissions preserve the entered details and show an error. The repository does not configure a notification recipient.
+The existing form in `enquiry.html` posts directly to Web3Forms. The public access key in `build.py` selects the form. Manage the recipient in the Web3Forms dashboard and verify delivery in that inbox after changing keys.
+
+Product links prefill the collection and design. With JavaScript enabled, the form checks for success before opening `thank-you.html` and retains entries on failure. Without JavaScript, Web3Forms handles the redirect to the live thank-you page.
 
 ### Optional live Instagram gallery
 The supplied client photos remain as a linked portfolio unless the server returns authorised Instagram media. This is not yet a live feed.
