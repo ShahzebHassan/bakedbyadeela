@@ -19,7 +19,7 @@ def photo(name,alt,cls='',eager=False):
     if name == 'premium-main-original':
         return f'<figure class="{cls} original-bouquet-photo"><img src="assets/{name}.png" alt="{escape(alt)}" width="1536" height="2048" loading="lazy" decoding="async"></figure>'
     sizes = {'adeela':(1660,2048),'wedding-bouquet':(1593,2048),'cake':(3072,4096),'buttercream-detail':(3024,4032),'jewel-bouquet':(1080,1350),'blush-duo':(3024,4032),'trailing-rose-wedding':(1080,1440)}
-    sizes.update({'large-peach': [1086, 1448], 'dome-blush': [1086, 1448], 'dome-ruby': [1086, 1448], 'wedding-red-floral': [1086, 1448], 'large-blush': [1120, 1404], 'dome-champagne': [1086, 1448], 'dome-spring': [1086, 1448], 'dome-blush-alt': [1086, 1448], 'large-berry': [1086, 1448]})
+    sizes.update({'large-peach': [1086, 1448], 'dome-blush': [1086, 1448], 'dome-ruby': [1086, 1448], 'wedding-red-floral': [1086, 1448], 'large-blush': [1120, 1404], 'dome-champagne': [1086, 1448], 'dome-spring': [1086, 1448], 'dome-pink-blue': [1086, 1448], 'large-berry': [1086, 1448]})
     sizes.update({'flower-basket-hero': [1086, 1448], 'peach-peony-hero': [1086, 1448], 'citrus-rose-bouquet': [1200, 1600], 'coral-garden-bouquet': [1179, 1557], 'jewel-bouquet-detail': [1200, 1600], 'buttercream-cupcakes': [1536, 2048], 'pink-rose-bouquet': [1200, 1600], 'pastel-rose-bouquet': [1200, 1600], 'lilac-bouquet-detail': [1200, 1600], 'bright-lily-bouquet': [1200, 1600], 'dome-collection': [1631, 1600], 'sunflower-bouquet': [1200, 1600], 'flower-basket-cake': [1200, 1600], 'blue-peony-bouquet': [1640, 2048], 'red-ivory-bouquet': [1170, 1457], 'sunset-petite-bouquet': [1200, 1600], 'peach-peony-bouquet': [1200, 1600]})
     sizes.update({'burgundy-cupcake-hero':(1086,1448),'floral-book-cake-hero':(1086,1448)})
     sizes.update(json.loads((ROOT / 'homepage-photo-sizes.json').read_text(encoding='utf-8-sig')))
@@ -147,7 +147,7 @@ WEDDING_GROUPS=[
   ('dome-spring','Spring garden dome','Dome bouquets','Yellow, blue, pink and lilac buttercream flowers in a rounded bouquet'),
   ('dome-champagne','Champagne rose dome','Dome bouquets','Soft pink roses and champagne chrysanthemums in a dome bouquet'),
   ('dome-ruby','Ruby & ivory dome','Dome bouquets','Red and ivory floral dome bouquet on a mirrored wedding table'),
-  ('dome-blush-alt','Blush & ivory — another view','Dome bouquets','An alternative view of the blush pink and ivory dome arrangement'),('dome-collection','Coordinated wedding domes','Dome bouquets','A collection of pink and ivory floral dome bouquets arranged together')]),
+  ('dome-pink-blue','Pink & blue dome','Dome bouquets','Pink and blue floral cupcake dome with ivory blooms on pale linen'),('dome-collection','Coordinated wedding domes','Dome bouquets','A collection of pink and ivory floral dome bouquets arranged together')]),
  ('wedding-cakes','Wedding cakes','Floral details and tiered designs to complement your wedding colours and the setting of your day.',[
   ('wedding-red-floral','Red floral wedding cake','Wedding cake','Two-tier ivory wedding cake with red flowers and gold R and A initials'),
   ('trailing-rose-wedding','Trailing rose wedding cake','Wedding cake','Four-tier white wedding cake with trailing red roses')]),
