@@ -342,3 +342,6 @@ p,dd{text-wrap:pretty}
 .wedding-collection-link h2{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:30px;margin:20px 0 0;line-height:1.15}
 .wedding-collection-link:hover h2{color:var(--rose)}
 @media(max-width:700px){.wedding-collection-grid{grid-template-columns:1fr;gap:35px}.wedding-collection-link h2{font-size:32px}}
+
+/* Keep the hosting badge clear of the live chat launcher and expanded chat. */
+#nl-badge-frame{left:0!important;right:auto!important;z-index:1000!important}
