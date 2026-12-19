@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Website editor | Baked By Adeela</title>
+<link rel="stylesheet" href="/studio/editor.css"><script type="module" src="/studio/editor.js"></script></head>
+<body>
+<form id="login">
+<img src="/assets/adeela-floral-logo.png" alt="Baked By Adeela">
+<h1>Website editor</h1><p>Sign in to update your photos, prices and wording.</p>
+<label for="password">Editor password</label>
+<input type="password" id="password" autocomplete="current-password" required>
+<button class="primary">Sign in</button><p id="error" role="alert"></p></form>
+<main id="desk" hidden>
+<header><img src="/assets/adeela-floral-logo.png" alt="Baked By Adeela">
+<select id="page" aria-label="Choose a page"></select>
+<button id="toggle">Preview</button><button id="publish" class="primary" disabled>Publish</button>
+</header>
+<div id="bar"><span id="status" role="status"></span><button id="discard" disabled>Discard</button><button id="undo" disabled>Undo publish</button><button id="logout">Sign out</button></div>
+<div class="workspace">
+<section id="panel">
+<div id="filters"><input type="search" id="search" placeholder="Find a design or phrase" aria-label="Search this page">
+<nav><button data-kind="text">Text</button><button data-kind="photo">Photos</button><button data-kind="price">Prices</button></nav></div>
+<div id="list"></div></section>
+<iframe title="Page preview" sandbox="allow-same-origin"></iframe>
+</div></main></body></html>

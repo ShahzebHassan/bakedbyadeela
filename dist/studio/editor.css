@@ -1,0 +1,53 @@
+@import url('/assets/fonts.css');
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#faf7f1;color:#473a3c;font:16px/1.45 'DM Sans',sans-serif}
+button,input,select,textarea,.upload{font:inherit;color:inherit;border:1px solid #b99fa4;border-radius:6px;padding:10px 13px;background:#fffdf9;min-width:0}
+input,textarea{display:block;width:100%;margin:7px 0 10px;resize:vertical}
+button,.upload{cursor:pointer;font-size:14px;font-weight:500}
+button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid #76505a;outline-offset:2px}
+.primary,button[aria-pressed=true],.upload{background:#704651;color:white;border-color:#704651}
+#login{margin:10vh auto;width:min(440px,92vw);padding:38px;background:#e9d4d5;border-radius:12px}
+#login img{width:155px;display:block;margin:auto}
+h1{font:500 45px 'Cormorant Garamond',serif;margin-bottom:5px;text-align:center}
+#login p{text-align:center;margin:8px 0 26px}
+#login button{width:100%;margin-top:6px}
+#login #error{margin:14px 0 0;color:#821230}
+#desk{height:100dvh;display:flex;flex-direction:column}
+header,#bar,nav,.row{display:flex;align-items:center;gap:10px}
+header{padding:10px 22px;background:#e9d4d5}
+header img{width:100px;margin-right:20px}
+select{width:min(350px,40vw);margin-right:auto;text-overflow:ellipsis}
+#bar{background:#e1e5da;padding:6px 20px;font-size:14px}
+#bar button,.reset{border:0;background:none;padding:6px;text-decoration:underline;text-underline-offset:3px}
+#status{flex:1}
+#status.bad{color:#90182d}
+.workspace{display:grid;grid-template-columns:clamp(390px,35vw,560px) 1fr;min-height:0;flex:1}
+iframe{border:0;width:100%;height:100%;background:white}
+#panel{display:flex;flex-direction:column;min-height:0;border-right:1px solid #d5c7c3}
+#filters{padding:12px 20px 16px}
+nav button{flex:1}
+#list{overflow:auto;padding:0 20px 50px}
+article{border-top:1px solid #d5c7c3;padding:20px 0}
+article.changed{border-left:4px solid #76505a;padding-left:10px}
+h2{font:500 27px/1.1 'Cormorant Garamond',serif;margin:0 0 10px;overflow-wrap:anywhere}
+small{font-size:13px;display:block;color:#76505a;margin-bottom:5px}
+.row img{width:82px;height:102px;object-fit:cover}
+.row div{flex:1}
+.photo img{width:100%;height:210px;object-fit:contain;background:#eee7e1;margin-bottom:12px}
+.upload{display:inline-block}
+#toggle{display:none}
+@media(max-width:800px){
+header{padding:10px;gap:6px}
+header img{display:none}
+header button,select{padding:10px 8px}
+select{flex:1}
+#bar{flex-wrap:wrap;gap:3px;padding:6px 12px}
+#status{flex-basis:100%}
+#bar button:last-child{margin-left:auto}
+.workspace{display:block;overflow:hidden}
+#panel{height:100%}
+#toggle{display:block}
+#desk.preview #panel,#desk:not(.preview) iframe{display:none}
+}

@@ -51,3 +51,18 @@ Flavour ideas remain explicitly draft pending confirmation. Pricing, exact colle
 
 ## Assets
 All visible photography was supplied by the client. See ASSETS.md. Font licences are in dist/assets.
+
+## Website editor
+
+Open /studio/ and use the private editor password. Choose a page, then select Text, Photos or Prices. Search by design name. On a phone, tap Preview to check the page and Edit to return. Publish saves the selected page. Discard cancels unsaved changes. Restore original clears an individual override after publishing. Undo publish swaps the two most recent published versions of that page.
+
+The content API stores published overrides and one prior version per page in the site-level Netlify Blobs store bakery-content. Photos are stored by digest. Only publish photos suitable for public use. Older photos can remain accessible by URL even after replacement. Sign out on shared devices. The password is never committed. To rotate it set STUDIO_KEY_SHA256 to the lowercase SHA-256 hex digest of a new random 36-character base64url password on the host. Keep the password and backups outside the repository.
+
+The static pages remain the baseline. Browser JavaScript applies saved edits on each visit. Without JavaScript or if storage fails, the baseline appears. Field keys use original text and image filenames, so check published overrides before changing those in the build source. Layout, navigation, form handling, additional products, and page metadata still live in code.
+
+## Moving the editor to Cloudflare Pages
+
+1. Keep the existing host running until verification. Pause editing during the final copy. Export current overrides and active photos from the repository root to a new file outside this repository with `python studio-core/transfer.py export https://bakedbyadeela.netlify.app ../published.zip`. The archive excludes undo history. Keep the repo and original assets too.
+2. Connect the repository to Cloudflare Pages. Use the same build command and output folder. Enable nodejs_compat with a current compatibility date. Bind an empty private R2 bucket as CONTENT to the production Pages Function. Use a separate bucket for previews. Set SITE_URL to the new HTTPS origin to update canonical URLs, sitemap and form redirect. Configure STUDIO_KEY_SHA256 if rotated. The shared API lives at /api/content on both hosts.
+3. Restore only to a trusted HTTPS deployment you control with `python studio-core/transfer.py restore https://YOUR-PAGES-HOST ../published.zip`. Enter the destination editor password when prompted. Restore skips identical content and stops if a different destination version exists.
+4. Test the new site, editor, contact form and Tawk.to domain settings before switching DNS. The optional Instagram function is Netlify-specific. The portfolio remains static unless that optional integration is ported. The Netlify deployment can stay online until the new host and content are verified.
